@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="210" viewBox="0 0 480 70" shape-rendering="crispEdges">
+  <title>Lihat semua repositori Khaidir</title>
+  <style>
+    @keyframes drift {to{transform:translateX(-120px)}}
+    @keyframes run {0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+    @keyframes paws {50%{transform:scaleX(.54)}}
+    @keyframes tail {50%{transform:translateY(2px)}}
+    @keyframes arrow {50%{transform:translate(2px,-2px)}}
+    @media(prefers-reduced-motion:no-preference){
+      .city{animation:drift 12s linear infinite}.road{animation:drift 1.84s linear infinite}
+      .cat{animation:run .46s steps(2) infinite}.tail{animation:tail .46s steps(2) infinite}
+      .legs{transform-origin:121px 55px;animation:paws .46s steps(3) infinite}
+      .arrow{animation:arrow 1.84s steps(3) infinite}
+    }
+  </style>
+  <defs>
+    <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#0b142f"/><stop offset=".57" stop-color="#244665"/><stop offset="1" stop-color="#51dcc8"/></linearGradient>
+    <pattern id="towers" width="120" height="60" patternUnits="userSpaceOnUse">
+      <path fill="#182947" d="M0 60V42h9V29h4v-7h1v7h5v9h9V17h9v16h12v14h10V28h7v-8h2v8h6v15h7V31h11v5h6V23h11v17h8v2h3v18z"/>
+      <path fill="#447399" d="M11 33h5v2h-5zm19-13h2v5h-2zm0 8h2v4h-2zm9 9h6v2h-6zm24-5h4v3h-4zm20 3h5v2h-5zm17-7h7v2h-7zm0 6h7v2h-7z"/>
+      <path fill="#ffb469" d="M34 21h2v2h-2zm0 8h2v2h-2zm28 8h7v2h-7zm23 3h2v2h-2zm18-14h3v2h-3z"/>
+    </pattern>
+    <pattern id="road" width="120" height="10" patternUnits="userSpaceOnUse"><path fill="#536488" d="M0 4h21v2H0zm44 0h10v2H44zm26 0h39v2H70z"/></pattern>
+  </defs>
+  <path fill="url(#blue)" d="M0 0h480v70H0z"/>
+  <circle cx="61" cy="24" r="15" fill="#ffe8b1"/>
+  <path fill="#f7cd95" d="M52 16h6v3h-6zm10 4h3v3h-3zm-11 5h4v4h-4z"/>
+  <path fill="#bcfff9" d="M11 12h2v2h-2zm12 9h1v1h-1zm17-14h1v1h-1zm49 7h2v2h-2zm30-6h2v2h-2zm40 10h1v1h-1zm40-10h2v2h-2zm87 4h1v1h-1zm146-4h2v2h-2zm27 14h1v1h-1z"/>
+  <path class="city" fill="url(#towers)" d="M0 0h600v60H0z"/>
+  <path fill="#0a122c" d="M0 56h480v14H0z"/>
+  <path fill="#6ef8d3" d="M0 56h480v2H0z"/>
+  <path class="road" fill="url(#road)" d="M0 60h600v10H0z"/>
+  <g fill="#080f24">
+    <path class="legs" d="M102 47h13v4h-6v5h-10v-3h3zm25 0h10v5h5v4h-11v-4h-4z"/>
+    <g class="cat">
+      <path class="tail" d="M109 43H97v-5H86v-7h-5v-7h8v5h4v5h9v4h7z"/>
+      <path d="M103 49V38h4v-3h12V20h4v4h4v3h11v-3h4v-4h4v20h-4v4h-6v6z"/>
+      <path fill="#3f496a" d="M107 39h12v3h-12zm15-11h20v2h-20z"/>
+      <path fill="#ffcf72" d="M130 33h3v5h-3zm10 0h3v5h-3z"/>
+      <path fill="#61f3d6" d="M117 31h7v10h-7zm3-5h3v5h-3zm3-2h17v2h-17z"/>
+      <path fill="#ff806e" d="M118 43h17v3h-17zm-8-12h9v4h-9zm-15-4h15v4H95z"/>
+    </g>
+  </g>
+  <path fill="#0a122c" d="M195 18h238v4h4v25h-4v4H195v-4h-4V22h4z"/>
+  <text x="208" y="40" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" letter-spacing="1.5" fill="#ffe8b1">SEMUA REPOSITORI</text>
+  <path class="arrow" fill="#61f3d6" d="M392 28h14v14h-4v-8l-10 10-3-3 10-10h-7z"/>
+</svg>

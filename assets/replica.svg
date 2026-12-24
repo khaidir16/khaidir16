@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Replikasi</title>
+  <style>
+    @keyframes copy{0%{transform:translateX(-3px);opacity:0}25%,75%{opacity:1}100%{transform:translateX(3px);opacity:0}}
+    @media(prefers-reduced-motion:no-preference){.bit{animation:copy 1.4s steps(7) infinite}}
+  </style>
+  <rect width="32" height="32" fill="#152149"/>
+  <path fill="#253970" d="M0 0h32L0 32z"/>
+  <g id="server">
+    <path fill="#091831" d="M1 6h12v20H1z"/>
+    <path fill="#6091d7" d="M2 7h10v5H2zm0 6h10v5H2zm0 6h10v5H2z"/>
+    <path fill="#9addeb" d="M2 7h10v1H2zm0 6h10v1H2zm0 6h10v1H2z"/>
+    <path fill="#caff9f" d="M3 9h2v2H3zm0 6h2v2H3zm0 6h2v2H3z"/>
+    <path fill="#1d477b" d="M7 9h4v2H7zm0 6h4v2H7zm0 6h4v2H7z"/>
+  </g>
+  <use xlink:href="#server" x="18"/>
+  <path class="bit" fill="#ffbd71" d="M14 15h2v-2l3 3-3 3v-2h-2z"/>
+</svg>

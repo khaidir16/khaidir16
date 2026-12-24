@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="84" height="56" viewBox="0 0 42 28">
+  <title>Kaset</title>
+  <style>
+    @keyframes turn {to{transform:rotate(360deg)}}
+    @media(prefers-reduced-motion:no-preference){.reel{animation:turn 3.68s steps(24) infinite}}
+  </style>
+  <path fill="#101832" d="M0 2h2V0h38v2h2v24h-2v2H2v-2H0z"/>
+  <path fill="#ff916b" d="M2 2h38v17H2z"/>
+  <path fill="#ffe5a9" d="M2 2h38v5H2z"/>
+  <path fill="#52dec8" d="M2 16h38v3H2z"/>
+  <rect x="6" y="7" width="30" height="11" rx="5" fill="#101832"/>
+  <path fill="#516285" d="M18 10h6v5h-6zM8 26l2-5h22l2 5z"/>
+  <path fill="#101832" d="M13 23h3v2h-3zm13 0h3v2h-3z"/>
+  <defs><g id="wheel"><circle r="3.5" fill="#ffeac5"/><path class="reel" fill="#0f1734" d="M-1-3h2v2h2v2H1v2h-2V1h-2v-2h2z"/></g></defs>
+  <use xlink:href="#wheel" x="12" y="12.5"/><use xlink:href="#wheel" x="30" y="12.5"/>
+</svg>

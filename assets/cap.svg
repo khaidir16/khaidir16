@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>CAP</title>
+  <style>
+    @keyframes route{0%{transform:translate(0,0)}33%{transform:translate(9px,16px)}66%{transform:translate(-9px,16px)}100%{transform:translate(0,0)}}
+    @media(prefers-reduced-motion:no-preference){.packet{animation:route 3s linear infinite}}
+  </style>
+  <rect width="32" height="32" fill="#0e343d"/>
+  <path stroke="#18565a" d="M4 0v32M12 0v32M20 0v32M28 0v32M0 4h32M0 12h32M0 20h32M0 28h32"/>
+  <path fill="#112a3a" stroke="#46d6bc" stroke-width="2" d="M16 7 25 23H7Z"/>
+  <path fill="#97ffe1" stroke="#092135" stroke-width="2" d="M12 3h8v8h-8zM3 19h8v8H3zm18 0h8v8h-8z"/>
+  <path fill="#208a8f" d="M14 5h4v4h-4zM5 21h4v4H5zm18 0h4v4h-4z"/>
+  <path class="packet" fill="#ffca67" d="M14 5h4v4h-4z"/>
+</svg>

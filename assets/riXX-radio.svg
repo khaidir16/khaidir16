@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="552" viewBox="0 0 480 184" role="img" aria-labelledby="title">
+  <title id="title">Khaidir FM — RIXX, Live after breakbeat. Kucing DJ di atas kota saat senja.</title>
+  <style>
+    @keyframes beat { 0%,45%,100% {transform:translateY(0)} 15% {transform:translateY(2px)} 68% {transform:translateY(-1px)} }
+    @keyframes blink { 0%,42%,46%,100% {transform:scaleY(1)} 44% {transform:scaleY(.09)} }
+    @keyframes flash { 0%,100% {opacity:.28} 50% {opacity:1} }
+    @keyframes fall { 0%,74% {opacity:0;transform:translate(32px,-12px)} 78% {opacity:1} 90%,100% {opacity:0;transform:translate(-64px,24px)} }
+    @keyframes float { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-5px)} }
+    @keyframes level { 0%,100% {transform:scaleY(.38)} 28% {transform:scaleY(1)} 70% {transform:scaleY(.6)} 84% {transform:scaleY(.8)} }
+    @keyframes spin { to {transform:rotate(360deg)} }
+    @keyframes glint { 0%,60% {transform:translateX(-80px)} 100% {transform:translateX(240px)} }
+    @media (prefers-reduced-motion:no-preference) {
+      .head {animation:beat .92s steps(4) infinite}
+      .eyes {transform-origin:0 89px;animation:blink 4.6s infinite}
+      .shine {animation:flash 2.3s infinite} .late {animation-delay:-1.15s}
+      .meteor {animation:fall 6s linear infinite} .second {animation-delay:-3s}
+      .note {animation:float 1.84s steps(5) infinite} .off {animation-delay:-.92s}
+      .a,.b,.c,.d {animation:level .92s steps(6) infinite}
+      .b {animation-delay:-.22s} .c {animation-delay:-.46s} .d {animation-delay:-.69s}
+      .record {animation:spin 2.76s linear infinite}
+      .glint {animation:glint 5.52s linear infinite}
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#091330"/><stop offset=".27" stop-color="#263060"/><stop offset=".51" stop-color="#b74770"/><stop offset=".73" stop-color="#ff8964"/><stop offset="1" stop-color="#ffdc87"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff6ae"/><stop offset=".5" stop-color="#ffaf59"/><stop offset="1" stop-color="#ff5267"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#ff9761" stop-opacity=".8"/><stop offset="1" stop-color="#ff625d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fffdf3"/><stop offset=".58" stop-color="#fff3c7"/><stop offset=".58" stop-color="#ffdb8e"/><stop offset="1" stop-color="#ffac71"/></linearGradient>
+    <pattern id="glass" width="13" height="12" patternUnits="userSpaceOnUse">
+      <path fill="#596597" d="M1 1h3v2H1zm5 0h3v2H6zM1 6h3v2H1z"/><path fill="#ff9474" d="M6 6h3v2H6z"/>
+    </pattern>
+    <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><path fill="#140e29" opacity=".09" d="M0 2h4v1H0z"/></pattern>
+    <path id="star" d="M-1-4h2v3h3v2H1v3h-2V1h-3v-2h3z"/>
+    <path id="streak" d="M0 0h6v2H0zm6-2h6v2H6zm6-2h6v2h-6zm6-2h6v2h-6zm6-2h6v2h-6z"/>
+    <path id="tower" d="M0 170V97h9V76h3v-8h1V53h1v15h3v8h5v26h12V91h10v29h23v-15h7v-8h13v17h15V94h6V71h2v23h8v14h13v62Z"/>
+    <path id="cross" d="M0 0h16v8h6v9h8V8h6V0h16v12h-6v8h-8v12h8v8h6v12H36v-8h-6v-9h-8v9h-6v8H0V40h6v-8h8V20H6v-8H0z"/>
+    <g id="logo" fill-rule="evenodd">
+      <path d="M0 0h42v5h6v24h-7v7h7v16H32V41h-6v-7H16v18H0zm16 12v10h16V12zM54 0h28v10h-6v32h6v10H54V42h6V10h-6z"/>
+      <use xlink:href="#cross" x="88"/><use xlink:href="#cross" x="146"/>
+    </g>
+    <clipPath id="letters"><path clip-rule="evenodd" d="M0 0h42v5h6v24h-7v7h7v16H32V41h-6v-7H16v18H0zm16 12v10h16V12zM54 0h28v10h-6v32h6v10H54V42h6V10h-6z"/><use xlink:href="#cross" x="88"/><use xlink:href="#cross" x="146"/></clipPath>
+    <path id="music" fill-rule="evenodd" d="M4 3h4V2h4V1h4v13h-2v2h-5v-4h2v-1h3V5h-4v1H6v11H4v1h-5v-4h2v-1h3z"/>
+    <g id="meter" fill="currentColor">
+      <path class="a" d="M0 0v-8h4v8zm24 0v-17h4v17zm18 0v-6h4v6z"/>
+      <path class="b" d="M6 0v-14h4v14zm12 0v-11h4v11zm18 0v-16h4v16z"/>
+      <path class="c" d="M12 0v-19h4v19zm18 0v-9h4v9z"/>
+      <path class="d" d="M48 0v-13h4v13zm6 0v-7h4v7z"/>
+    </g>
+    <g id="earphone">
+      <path fill="#0c1029" d="M0 6h3V1h12v3h3v25h-3v4H3v-4H0z"/>
+      <path fill="#1c9ea9" d="M2 8h3V4h8v25H5v-4H2z"/><path fill="#65ffde" d="M3 8h2V5h5v20H5v-2H3z"/>
+      <path fill="#d0ffdf" d="M5 9h2v9H5z"/><path fill="#354666" d="M14 7h2v18h-2z"/>
+    </g>
+    <g id="paw">
+      <path fill="#0a1129" d="M0 0h22v12h-3v3H3v-3H0z"/><path fill="#343552" d="M2 1h18v10H2z"/>
+      <path fill="#ffe5ac" d="M3 8h3V6h10v2h3v4H3z"/><path fill="#cf7764" d="M7 9h2v3H7zm6 0h2v3h-2z"/>
+    </g>
+  </defs>
+  <g shape-rendering="crispEdges">
+    <path fill="url(#sky)" d="M0 0h480v184H0z"/>
+    <circle cx="348" cy="91" r="113" fill="url(#halo)"/>
+    <circle cx="348" cy="91" r="63" fill="url(#sun)"/>
+    <path fill="#ef6367" d="M284 79h128v1H284zm0 9h128v2H284zm0 11h128v3H284zm0 12h128v5H284zm0 12h128v7H284z"/>
+    <g fill="#ffeac6">
+      <path d="M8 34h2v2H8zM23 9h1v1h-1zm68 32h2v2h-2zm35-26h2v2h-2zm17 22h1v1h-1zm41-26h2v2h-2zm19 20h1v1h-1zm31-11h2v2h-2zm13 27h1v1h-1zm18-32h1v1h-1zm9 54h2v2h-2zm17-42h2v2h-2zm16-16h1v1h-1zm11 16h2v2h-2zm54-13h2v2h-2zm14 18h1v1h-1zm29-21h2v2h-2zm5 48h2v2h-2zm40-31h2v2h-2zm11 18h1v1h-1z"/>
+      <g class="shine"><use xlink:href="#star" x="159" y="24"/><use xlink:href="#star" x="440" y="17"/><use xlink:href="#star" x="267" y="47"/></g>
+      <g class="shine late" fill="#86ffe7"><use xlink:href="#star" x="215" y="39"/><use xlink:href="#star" x="337" y="13"/><use xlink:href="#star" x="454" y="62"/></g>
+      <g transform="translate(208 21)"><use class="meteor" xlink:href="#streak"/></g>
+      <g transform="translate(436 35)"><use class="meteor second" xlink:href="#streak"/></g>
+    </g>
+    <path fill="#ffae84" opacity=".64" d="M218 76h24v-3h11v-4h25v4h12v3h22v2h-94zM391 55h32v-3h13v-4h16v2h11v3h17v4h-89zM0 48h19v2H0zm229 45h39v2h-39zM405 64h29v2h-29z"/>
+    <g fill="#7a3e62"><use xlink:href="#tower" transform="translate(128 43)"/><use xlink:href="#tower" transform="translate(238 25)"/><use xlink:href="#tower" transform="translate(379 -2)"/></g>
+    <path fill="#342e54" d="M0 184V82h16v35h16v-8h24v16h95V99h18v12h14v-5h31v15h12V97h15v8h6v27h15v-17h22v12h100v-15h17V92h21v12h14V83h6V69h2v14h8v31h9V78h15V56h14v128Z"/>
+    <path fill="url(#glass)" d="M0 87h14v67H0zm170 28h45v40h-45zm58-13h10v34h-10zm36 18h18v20h-18zm133-23h14v31h-14zm31-11h12v51h-12zm26-5h12v58h-12zm14-21h12v77h-12z"/>
+    <path fill="#101632" d="M0 184V107h23v25h31v-9h34v8h75v-7h35v9h11v-9h27v16h18v-10h28v26h125v-16h32v-18h19v-18h22v80Z"/>
+    <path fill="#37436d" d="M0 145h239v2H0zm0 26h480v2H0zm0 6h480v2H0zM445 128h10v3h-10zm0 6h10v3h-10zm17-25h14v2h-14zm0 6h14v2h-14z"/>
+    <!-- Lettering and meter -->
+    <g font-family="Consolas, 'Courier New', monospace" font-weight="bold">
+      <path fill="#6affdd" d="M23 22h3v7h-3zm5-5h3v17h-3zm5 3h3v11h-3zm5 3h3v5h-3z"/>
+      <text x="48" y="30" font-size="12" letter-spacing="1.5" fill="#cdfff2">KHAIDIR.FM</text>
+      <g transform="translate(28 49) skewX(-5)">
+        <use xlink:href="#logo" fill="#0b102a" stroke="#0b102a" stroke-width="6" y="6"/>
+        <use xlink:href="#logo" fill="#d73958" stroke="#0b102a" stroke-width="4" y="3"/>
+        <use xlink:href="#logo" fill="url(#cream)" stroke="#fff6db" stroke-width="1"/>
+        <g clip-path="url(#letters)"><path class="glint" fill="white" opacity=".66" d="M-30 56 0-4h14l-30 60zm21 0L21-4h5L-4 56z"/></g>
+      </g>
+      <path fill="#101632" d="M19 116h209v21H19z"/>
+      <text x="25" y="131" font-size="12.5" letter-spacing="2.3" fill="#fff3cb">LIVE AFTER BREAKBEAT</text>
+    </g>
+    <path fill="#101632" d="M19 140h215v29H19z"/>
+    <g transform="translate(24 163) scale(1.13 1)"><use xlink:href="#meter" color="#59f5dd"/><use xlink:href="#meter" transform="translate(118 0) scale(-1 1)" color="#ffd685"/><use xlink:href="#meter" x="120" color="#ff7680"/></g>
+    <!-- The DJ -->
+    <g transform="translate(264 83)"><use class="note" xlink:href="#music" fill="#101632" stroke="#101632" stroke-width="4"/><use class="note" xlink:href="#music" fill="#73ffe5"/></g>
+    <g transform="translate(401 46) scale(.8)"><use class="note off" xlink:href="#music" stroke="#101632" stroke-width="4"/><use class="note off" xlink:href="#music" fill="#fff4ad"/></g>
+    <path fill="none" stroke="#0a1027" stroke-width="14" d="M366 138h46v-9h10v-16h-7v-7h-7"/>
+    <path fill="none" stroke="#363758" stroke-width="7" d="M367 136h43v-9h10v-13h-7v-6h-7"/>
+    <path fill="#ffd28d" d="M402 102h10v12h-10z"/>
+    <path fill="#0a1027" d="M299 138v-17h8v-10h11v-9h50v9h11v10h7v20z"/>
+    <path fill="#333551" d="M304 137v-14h8v-9h60v9h8v14z"/>
+    <path fill="#ffd398" d="M328 114h30v8h-5v6h-5v5h-10v-5h-5v-6h-5z"/>
+    <g class="head">
+      <path fill="none" stroke="#10142d" stroke-width="10" d="M298 85V63h6V52h9V42h12v-4h35v4h12v10h9v11h6v22"/>
+      <path fill="none" stroke="#51eddb" stroke-width="3" d="M296 80V62h6V51h9V41h13v-5h37v5h13v10h9v11h6v18"/>
+      <path fill="#090f28" d="M302 99V49h5v-6h7v5h6v5h6v5h33v-5h6v-5h6v-5h7v6h5v50h-5v7h-7v6h-11v4h-35v-4h-11v-6h-7v-7z"/>
+      <path fill="#2e304d" d="M307 96V51h5v5h5v5h6v4h38v-4h6v-5h5v-5h5v45h-6v7h-8v4h-41v-4h-9v-7z"/>
+      <path fill="#ff917e" d="M310 55h3v4h4v4h4v3h-7v4h-4zm65 0h-3v4h-4v4h-4v3h7v4h4z"/>
+      <path fill="#15192f" d="M307 81h6v-6h12v-5h36v5h12v6h4v17h-6v6h-11v6h-35v-6h-12v-6h-6zM334 65h4v8h-4zm8 0h4v11h-4zm8 0h4v8h-4z"/>
+      <g class="eyes">
+        <path fill="#ffce65" d="M320 82h9v13h-9zm36 0h9v13h-9z"/>
+        <path fill="#fffbd6" d="M320 82h5v5h-5zm36 0h5v5h-5z"/>
+      </g>
+      <path fill="#fc7b7c" d="M314 96h9v3h-9zm48 0h9v3h-9zm-22-5h5v4h-5z"/>
+      <path fill="none" stroke="#ffdeb1" stroke-width="2" d="M335 97v3h5v-2h5v2h5v-3"/>
+      <use xlink:href="#earphone" x="290" y="73"/><use xlink:href="#earphone" transform="translate(395 73) scale(-1 1)"/>
+    </g>
+    <!-- Deck -->
+    <path fill="#080e25" d="M248 147h184v20H248zM264 129h152l16 18H248z"/>
+    <path fill="#49557b" d="M266 132h148l12 14H254z"/>
+    <path fill="#283453" d="M252 150h176v13H252z"/>
+    <path fill="#68f8de" d="M252 148h176v2H252zm4 7h21v4h-21zm134 0h6v4h-6zm9 0h6v4h-6z"/>
+    <path fill="#ff786c" d="M281 155h7v4h-7zm127 0h6v4h-6zm9 0h6v4h-6z"/>
+    <g transform="translate(298 139) scale(1 .24)">
+      <circle r="32" fill="#0e142a" stroke="#bbdef2" stroke-width="3"/>
+      <g class="record"><circle r="24" fill="none" stroke="#5a6687" stroke-width="6" stroke-dasharray="22 53"/><circle r="12" fill="#fa7476"/><circle r="4" cx="4" fill="#ffeaa0"/></g>
+    </g>
+    <path fill="#09132c" d="M338 134h5v10h-5zm10 0h5v10h-5zm10 0h5v10h-5zm11 0h42v10h-42z"/>
+    <path fill="#ffda86" d="M337 135h7v3h-7zm10 5h7v3h-7zm10-4h7v3h-7z"/>
+    <g transform="translate(373 143) scale(.6 .43)"><use xlink:href="#meter" color="#64ffe5"/></g>
+    <use xlink:href="#paw" x="297" y="122"/><use xlink:href="#paw" x="365" y="122"/>
+    <path fill="none" stroke="#080f2a" stroke-width="4" d="M294 100v13h-7v11h-18v9h-9v12h-16v14h-9v16h15v-8m154-1v12h39v-14h37"/>
+    <path fill="url(#scan)" d="M0 0h480v184H0z"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="46" viewBox="0 0 408 46">
+  <title>Halo, saya Khaidir! Web, mobile, data.</title>
+  <style>
+    @keyframes type {0%,48%,52%,100%{transform:translateX(-304px)}16%,41%,68%,93%{transform:translateX(0)}}
+    @keyframes swap {0%,49.99%{opacity:1}50%,100%{opacity:0}}
+    @keyframes cursor {50%{opacity:.15}}
+    .text {font:bold 26px 'Courier New',monospace;fill:#24818a}
+    .fields {opacity:0}
+    @media(prefers-color-scheme:dark){.text{fill:#53d9c7}}
+    @media(prefers-reduced-motion:no-preference){
+      .mask,.caret {animation:type 9.2s steps(19) infinite}
+      .hello,.fields {animation:swap 9.2s steps(1) infinite}
+      .fields {animation-delay:-4.6s}
+      .blink {animation:cursor .92s steps(1) infinite}
+    }
+  </style>
+  <clipPath id="reveal"><rect class="mask" x="44" width="308" height="46"/></clipPath>
+  <g class="text" clip-path="url(#reveal)">
+    <text class="hello" x="52" y="32" textLength="298" lengthAdjust="spacingAndGlyphs">Halo, saya Khaidir!</text>
+    <text class="fields" x="52" y="32" textLength="298" lengthAdjust="spacingAndGlyphs">Web / Mobile / Data</text>
+  </g>
+  <g class="caret"><path class="blink" d="M354 10h5v25h-5z" fill="#ee7660"/></g>
+</svg>

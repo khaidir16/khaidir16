@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>PRAKARSA</title>
+  <style>
+    @keyframes lift{0%,100%{transform:translateY(1px)}50%{transform:translateY(-1px)}}
+    @media(prefers-reduced-motion:no-preference){.heart{animation:lift 1.8s steps(3) infinite}}
+  </style>
+  <rect width="32" height="32" fill="#542640"/>
+  <path fill="#a33b56" d="M0 19h32v13H0z"/>
+  <path fill="#1b172d" d="M2 14h28v13H19v2h-6v-2H2z"/>
+  <path fill="#ff9871" d="M3 15h26v10H18v2h-4v-2H3z"/>
+  <path fill="#fff1bd" d="M5 13h8v1h2v10h-2v-1H5zm22 0h-8v1h-2v10h2v-1h8z"/>
+  <path fill="#d88f65" d="M7 16h5v1H7zm0 3h6v1H7zm13-3h5v1h-5zm-1 3h6v1h-6z"/>
+  <g class="heart"><path fill="#ff596b" d="M10 5h2V3h3v2h2V3h3v2h2v3h-2v2h-2v2h-4v-2h-2V8h-2z"/><path fill="#fff1bd" d="M12 5h2v2h-2zM5 7h2v2H5zm20 0h2v2h-2z"/></g>
+</svg>
