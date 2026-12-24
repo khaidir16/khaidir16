@@ -2,6 +2,8 @@
   <title>Replikasi</title>
   <style>
     @keyframes copy{0%{transform:translateX(-3px);opacity:0}25%,75%{opacity:1}100%{transform:translateX(3px);opacity:0}}
+    @keyframes signal{50%{opacity:.4}}
+    @media(prefers-reduced-motion:reduce){.bit{animation:signal 2.4s infinite}}
     @media(prefers-reduced-motion:no-preference){.bit{animation:copy 1.4s steps(7) infinite}}
   </style>
   <rect width="32" height="32" fill="#152149"/>

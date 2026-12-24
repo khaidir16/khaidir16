@@ -2,6 +2,8 @@
   <title>CAP</title>
   <style>
     @keyframes route{0%{transform:translate(0,0)}33%{transform:translate(9px,16px)}66%{transform:translate(-9px,16px)}100%{transform:translate(0,0)}}
+    @keyframes glow{50%{fill:#69ffdf}}
+    @media(prefers-reduced-motion:reduce){.packet{animation:glow 2.6s infinite}}
     @media(prefers-reduced-motion:no-preference){.packet{animation:route 3s linear infinite}}
   </style>
   <rect width="32" height="32" fill="#0e343d"/>

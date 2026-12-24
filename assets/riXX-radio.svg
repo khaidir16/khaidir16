@@ -9,6 +9,15 @@
     @keyframes level { 0%,100% {transform:scaleY(.38)} 28% {transform:scaleY(1)} 70% {transform:scaleY(.6)} 84% {transform:scaleY(.8)} }
     @keyframes spin { to {transform:rotate(360deg)} }
     @keyframes glint { 0%,60% {transform:translateX(-80px)} 100% {transform:translateX(240px)} }
+    @keyframes mellow { 0%,100% {transform:scaleY(.66)} 50% {transform:scaleY(1)} }
+    @media (prefers-reduced-motion:reduce) {
+      .head {animation:beat 2.8s ease-in-out infinite}
+      .eyes {transform-origin:0 89px;animation:blink 5.6s infinite}
+      .shine {animation:flash 4.6s infinite} .late {animation-delay:-2.3s}
+      .a,.b,.c,.d {animation:mellow 1.84s ease-in-out infinite}
+      .b {animation-delay:-.46s} .c {animation-delay:-.92s} .d {animation-delay:-1.38s}
+      .record {animation:spin 8s linear infinite}
+    }
     @media (prefers-reduced-motion:no-preference) {
       .head {animation:beat .92s steps(4) infinite}
       .eyes {transform-origin:0 89px;animation:blink 4.6s infinite}

@@ -2,6 +2,8 @@
   <title>Makassar</title>
   <style>
     @keyframes drift {to{transform:translateX(-8px)}}
+    @keyframes shimmer {50%{opacity:.55}}
+    @media (prefers-reduced-motion:reduce){ .wave{animation:shimmer 3s infinite} }
     @media (prefers-reduced-motion:no-preference){ .wave{animation:drift 1.8s steps(8) infinite} }
   </style>
   <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#193866"/><stop offset=".56" stop-color="#fe8077"/></linearGradient></defs>

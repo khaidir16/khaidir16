@@ -2,6 +2,8 @@
   <title>PRAKARSA</title>
   <style>
     @keyframes lift{0%,100%{transform:translateY(1px)}50%{transform:translateY(-1px)}}
+    @keyframes glow{50%{opacity:.65}}
+    @media(prefers-reduced-motion:reduce){.heart{animation:glow 3.2s infinite}}
     @media(prefers-reduced-motion:no-preference){.heart{animation:lift 1.8s steps(3) infinite}}
   </style>
   <rect width="32" height="32" fill="#542640"/>

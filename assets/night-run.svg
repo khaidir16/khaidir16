@@ -6,6 +6,11 @@
     @keyframes paws {50%{transform:scaleX(.54)}}
     @keyframes tail {50%{transform:translateY(2px)}}
     @keyframes arrow {50%{transform:translate(2px,-2px)}}
+    @media(prefers-reduced-motion:reduce){
+      .tail{animation:tail 2.4s ease-in-out infinite}
+      .cat{animation:run 2.4s ease-in-out infinite}
+      .arrow{animation:arrow 3s ease-in-out infinite}
+    }
     @media(prefers-reduced-motion:no-preference){
       .city{animation:drift 12s linear infinite}.road{animation:drift 1.84s linear infinite}
       .cat{animation:run .46s steps(2) infinite}.tail{animation:tail .46s steps(2) infinite}

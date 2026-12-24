@@ -2,6 +2,7 @@
   <title>Kaset</title>
   <style>
     @keyframes turn {to{transform:rotate(360deg)}}
+    @media(prefers-reduced-motion:reduce){.reel{animation:turn 10s linear infinite}}
     @media(prefers-reduced-motion:no-preference){.reel{animation:turn 3.68s steps(24) infinite}}
   </style>
   <path fill="#101832" d="M0 2h2V0h38v2h2v24h-2v2H2v-2H0z"/>

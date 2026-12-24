@@ -7,6 +7,12 @@
     .text {font:bold 26px 'Courier New',monospace;fill:#24818a}
     .fields {opacity:0}
     @media(prefers-color-scheme:dark){.text{fill:#53d9c7}}
+    @keyframes fade {0%,42%,100%{opacity:1}50%,92%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){
+      .hello,.fields {animation:fade 10s ease-in-out infinite}
+      .fields {animation-delay:-5s}
+      .blink {animation:cursor 2s ease-in-out infinite}
+    }
     @media(prefers-reduced-motion:no-preference){
       .mask,.caret {animation:type 9.2s steps(19) infinite}
       .hello,.fields {animation:swap 9.2s steps(1) infinite}
