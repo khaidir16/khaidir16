@@ -3,11 +3,15 @@
   <style>
     @keyframes rain{to{transform:translateY(72px)}}@keyframes mist{50%{opacity:.16}}@keyframes rise{50%{transform:translateY(-6px)}}
     .steam{animation:mist 4s infinite}.delay{animation-delay:-1.8s}
+    path[fill="#202745"],rect[rx="9"]{fill:#230506}path[fill="#13172b"],rect[rx="4"]{fill:#060404}path[fill="#794e5f"]{fill:#800810}
+    use{color:#a7090f}use+use{color:#521214}circle{animation:mist 6s infinite}circle:nth-child(odd){animation-delay:-2.5s}circle[cy="130"]{fill:#ff241c}
+    text{fill:#fff0eb}.air{stroke:#ffe9e5}#rain path{stroke:#ff8581}rect[stroke]{stroke:#bc171d}
+    @keyframes spectrum{50%{transform:scaleY(.31)}}@media(prefers-reduced-motion:no-preference){path[stroke-width="3"]{transform-origin:0 82px;animation:spectrum 1.2s infinite}}
     @media(prefers-reduced-motion:no-preference){.rain{animation:rain 2.4s linear infinite}.air{animation:rise 4s infinite}}
   </style>
   <defs>
-    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0c1b40"/><stop offset=".6" stop-color="#446490"/><stop offset="1" stop-color="#cb8090"/></linearGradient>
-    <radialGradient id="bulb"><stop stop-color="#fff5cd"/><stop offset=".45" stop-color="#fda76e" stop-opacity=".72"/><stop offset="1" stop-color="#ff856a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#060404"/><stop offset=".6" stop-color="#71030b"/><stop offset="1" stop-color="#cd1010"/></linearGradient>
+    <radialGradient id="bulb"><stop stop-color="#ffe1d8"/><stop offset=".45" stop-color="#ff201c" stop-opacity=".82"/><stop offset="1" stop-color="#ff0a0e" stop-opacity="0"/></radialGradient>
     <pattern id="rain" width="57" height="72" patternUnits="userSpaceOnUse"><path stroke="#cbdbf3" opacity=".35" d="M4 7v32m26-29v10m15 21v21M9 51v13m12-30v6"/></pattern>
     <g id="mug"><path fill="none" stroke="currentColor" stroke-width="4" d="M-14-22q-22-6-16 10 4 8 17 8"/><path fill="currentColor" d="M-19-26h38q1 26-12 26H-8q-12 0-11-26"/><ellipse cy="-26" rx="19" ry="4" fill="#fff1d7"/><ellipse cy="-25" rx="16" ry="2.6" fill="#613d47"/></g>
   </defs>

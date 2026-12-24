@@ -2,15 +2,23 @@
   <title>1–24 Desember 2026. Total 93 kontribusi pada 10 hari, puncak 56 pada 24 Desember.</title>
   <style>text{font:bold 11px monospace;text-anchor:middle;fill:#ffeed7}@keyframes dim{50%{opacity:.42}}.stars{animation:dim 5s infinite}</style>
   <defs>
-    <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#19233d"/><stop offset=".42" stop-color="#7d5a87"/><stop offset=".65" stop-color="#ef9a89"/><stop offset="1" stop-color="#414573"/></linearGradient>
-    <linearGradient id="tower" x2="0" y2="1"><stop stop-color="#fd9c98"/><stop offset="1" stop-color="#ffe3a2"/></linearGradient>
+    <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#070405"/><stop offset=".42" stop-color="#6e0307"/><stop offset=".65" stop-color="#e21217"/><stop offset="1" stop-color="#250304"/></linearGradient>
+    <linearGradient id="tower" x2="0" y2="1"><stop stop-color="#fa0d18"/><stop offset="1" stop-color="#ffafa1"/></linearGradient>
     <pattern id="reflection" width="56" height="12" patternUnits="userSpaceOnUse"><path stroke="#d9949d" d="M1 3h27m6 3h15m-36 4h26"/></pattern>
   </defs>
+  <style>
+    circle{animation:dim 7s infinite}#reflection path{stroke:#ff342e}text{fill:#ffebe6}path[fill="#353354"]{fill:#270205}path[fill="#141c34"]{fill:#090405}
+    @keyframes drift{50%{transform:translateX(28px)}}@keyframes shine{50%{stop-color:#ff6961}}
+    #tower stop:first-child{animation:shine 4s infinite}@media(prefers-reduced-motion:no-preference){.cloud{animation:drift 11s infinite}}
+  </style>
+  <filter id="silver" color-interpolation-filters="sRGB"><feColorMatrix values=".64 .24 .12 0 0  .64 .24 .12 0 0  .64 .24 .12 0 0  0 0 0 1 0"/></filter>
+  <g filter="url(#silver)">
   <rect width="480" height="166" fill="url(#lake)"/>
-  <circle cx="332" cy="57" r="29" fill="#ffdbb8"/><path fill="#b487a4" d="M275 51h62l-9 3h-61zm38 11h119l-55 5h-57z"/>
+  <circle cx="332" cy="57" r="29" fill="#ff322b"/><path class="cloud" fill="#7e0e13" d="M275 51h62l-9 3h-61zm38 11h119l-55 5h-57z"/>
   <path class="stars" fill="#fff0bf" d="M224 38h3v3h-3zm34-19h3v3h-3zm127 18h4v4h-4zm-10-23h2v2h-2zM73 11h2v2h-2z"/>
   <path fill="#353354" d="M0 87l69-18 84 19 77-42 74 35 86-25 45 26V0h24v72l21-5v66H0z"/>
   <path fill="#141c34" d="M0 99l153-13 101 11 87-19 139 13v75H0z"/>
+  </g>
   <text x="23" y="35" style="text-anchor:start;font:italic 24px Georgia,serif">93 kontribusi</text><text x="24" y="54" style="text-anchor:start">10 HARI AKTIF / 1–24 DES 2026</text>
   <g transform="translate(24 120)">
     <g fill="url(#tower)" transform="scale(1 -1.75)">

@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="336" viewBox="0 0 480 112">
   <title>RIXX Arcade · Tiga babak, dua belas koin</title>
   <style>@keyframes dim{50%{opacity:.55}}.lamps{animation:dim 3.8s infinite}.echo{animation-delay:-1.9s}</style>
-  <defs><linearGradient id="velvet"><stop stop-color="#4f213f"/><stop offset=".52" stop-color="#993849"/><stop offset="1" stop-color="#321e40"/></linearGradient></defs>
+  <style>
+    .lamps{stroke:#ff524a}text{fill:#fff0e9}path[fill="#f7dec2"]{fill:#100405}path[stroke="#c68d83"]{stroke:#a7090d}
+    path:last-child{fill:#fa151a;animation:dim 2.6s infinite}@keyframes chase{to{stroke-dashoffset:-40}}
+    @media(prefers-reduced-motion:no-preference){.lamps{animation:dim 4s infinite,chase 3s linear infinite}.echo{animation-direction:normal,reverse}}
+  </style>
+  <defs><linearGradient id="velvet"><stop stop-color="#360205"/><stop offset=".52" stop-color="#790309"/><stop offset="1" stop-color="#300205"/></linearGradient></defs>
   <rect width="480" height="112" fill="url(#velvet)"/>
   <path stroke="#ffcba6" stroke-dasharray="1 9" stroke-width="5" stroke-linecap="round" class="lamps" d="M10 10h460"/><path stroke="#ffcba6" stroke-dasharray="1 9" stroke-width="5" stroke-linecap="round" class="lamps echo" d="M10 102h460"/>
   <path fill="#f7dec2" d="M10 20h460v72H10z"/><path stroke="#c68d83" d="M10 25h460M10 87h460M76 20v72m328-72v72"/>

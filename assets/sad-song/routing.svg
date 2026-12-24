@@ -2,10 +2,16 @@
   <title>Konser terakhir · Panggung dan tiga server</title>
   <style>text{font:bold 18px monospace;text-anchor:middle;fill:#fff0cc}@keyframes lights{50%{opacity:.38}}@keyframes cable{to{stroke-dashoffset:-80}}.spot{animation:lights 4s infinite}.other{animation-delay:-2s}@media(prefers-reduced-motion:no-preference){.signal{animation:cable 5s linear infinite}}</style>
   <defs>
-    <linearGradient id="stage" x2="0" y2="1"><stop stop-color="#131831"/><stop offset=".7" stop-color="#67436e"/><stop offset="1" stop-color="#c36577"/></linearGradient>
+    <linearGradient id="stage" x2="0" y2="1"><stop stop-color="#070304"/><stop offset=".7" stop-color="#560408"/><stop offset="1" stop-color="#c5070c"/></linearGradient>
     <g id="amp"><rect x="-31" y="-22" width="62" height="57" rx="4" fill="#15162a" stroke="currentColor" stroke-width="2"/><circle r="17" fill="#36314f" stroke="currentColor"/><path stroke="currentColor" stroke-width="2" d="M-18 26h36"/></g>
     <pattern id="crowd" width="47" height="30" patternUnits="userSpaceOnUse" y="130"><circle cx="12" cy="11" r="7"/><circle cx="36" cy="17" r="8"/><path d="M0 29Q12 2 22 26L20 0l5 16 8 9h14v7H0z"/></pattern>
   </defs>
+  <style>
+    .spot{fill:#a6040c}.other{fill:#f52421}.signal{stroke:#ffaaa1}#amp rect,circle[cx]{fill:#090405}#amp circle{fill:#51090d;animation:lights 2.4s infinite}use{color:#ff514e}use[x="240"]{color:#ffcdc6}
+    path[fill="#131629"]{fill:#310407}path[fill="#ffe2b7"],text{fill:#ffeae3}
+    @keyframes swing{50%{transform:skewX(14deg)}}@keyframes bounce{50%{transform:translateY(-4px)}}
+    @media(prefers-reduced-motion:no-preference){.spot{animation:lights 4s infinite,swing 8s infinite}.other{animation-delay:-2s,-4s}path:last-child[fill="url(#crowd)"]{animation:bounce 1.5s infinite}}
+  </style>
   <rect width="480" height="160" fill="url(#stage)"/>
   <path class="spot" fill="#a578a9" d="M0 0h16l116 126H32zm460 0h20l-45 126H330z"/><path class="spot other" fill="#e59c8d" d="M179 0h6l103 127H184zm116 0h6l-20 127H179z"/>
   <path class="signal" stroke="#ffd69a" stroke-width="2" stroke-dasharray="8 8" fill="none" d="M77 87h68V31h74m42 0h74v56h74M240 31v63"/>

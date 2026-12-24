@@ -2,23 +2,30 @@
   <title>Naik gunung · Satu tenda di atas kabut</title>
   <style>
     @keyframes fog{50%{transform:translateX(40px)}}@keyframes flicker{50%{opacity:.48}}
-    .fire{animation:flicker 3s infinite}@media(prefers-reduced-motion:no-preference){.mist{animation:fog 19s ease-in-out infinite}}
+    .fire{animation:flicker 3s infinite}.mist{fill:#ff372e;animation:haze 7s infinite}circle[cy="63"]{fill:#ff3931;animation:flicker 8s infinite}
+    @keyframes haze{50%{opacity:.12}}@keyframes sparks{from{opacity:0}35%{opacity:1}to{transform:translate(12px,-46px);opacity:0}}
+    .ash{animation:flicker 2.5s infinite}.ash+path{animation-delay:-1.3s}
+    @media(prefers-reduced-motion:no-preference){.mist{animation:fog 19s ease-in-out infinite}.ash{animation-name:sparks}}
   </style>
   <defs>
-    <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#2b3057"/><stop offset=".4" stop-color="#ca839b"/><stop offset=".75" stop-color="#ffad77"/></linearGradient>
-    <radialGradient id="warm"><stop stop-color="#ffb84f"/><stop offset="1" stop-color="#ff747a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#090304"/><stop offset=".4" stop-color="#87030a"/><stop offset=".75" stop-color="#ff1c1f"/></linearGradient>
+    <radialGradient id="warm"><stop stop-color="#ff493c"/><stop offset="1" stop-color="#f40c11" stop-opacity="0"/></radialGradient>
     <path id="pine" d="M0 0-9 22h5l-10 17h8l-13 18h16v14h6V57h16L6 39h8L4 22h5z"/>
   </defs>
+  <filter id="silver" color-interpolation-filters="sRGB"><feColorMatrix values=".64 .24 .12 0 0  .64 .24 .12 0 0  .64 .24 .12 0 0  0 0 0 1 0"/></filter>
+  <g filter="url(#silver)">
   <rect width="480" height="164" fill="url(#dusk)"/>
   <circle cx="318" cy="63" r="35" fill="#ffe0b6"/>
   <path stroke="#fad2d3" d="M289 37h95m-76 9h43M98 26h70M62 32h56"/>
-  <path fill="#745776" d="M0 90 70 37 118 66 201 9 266 72 292 61 331 85 410 31 480 87v52H0z"/>
-  <path fill="#efb8b1" d="M124 62 201 9l46 44-39-23-11 18-9-16zm222 14 64-45 26 21-29-7z"/>
-  <path fill="#374369" d="M0 84l72-22 113 45 74-35 51 28 84-42 86 43v50H0z"/>
+  <path fill="#450405" d="M0 90 70 37 118 66 201 9 266 72 292 61 331 85 410 31 480 87v52H0z"/>
+  <path fill="#c7171c" d="M124 62 201 9l46 44-39-23-11 18-9-16zm222 14 64-45 26 21-29-7z"/>
+  <path fill="#240304" d="M0 84l72-22 113 45 74-35 51 28 84-42 86 43v50H0z"/>
   <path class="mist" fill="#ffddce" opacity=".4" d="M-40 77q67-14 135 7t164-1q72-12 177 8t60 13H-40z"/>
-  <path fill="#232944" d="M0 91q93 5 141 31t105 4q90-38 234-52v90H0z"/>
-  <g fill="#11192d"><use href="#pine" transform="translate(26 14) scale(1.7)"/><use href="#pine" x="66" y="52"/><use href="#pine" x="105" y="69"/><use href="#pine" transform="translate(446 13) scale(1.6)"/><use href="#pine" x="401" y="41"/><path d="M0 107q61 0 119 26t163 1q130-37 198-20v50H0z"/></g>
-  <path fill="#df766b" d="M135 137l34-52h54l35 52z"/><path fill="#ffcf8b" d="M135 137l34-52 34 52z"/><path fill="#282346" d="M150 137l19-38 19 38z"/>
+  <path fill="#160305" d="M0 91q93 5 141 31t105 4q90-38 234-52v90H0z"/>
+  <g fill="#060404"><use href="#pine" transform="translate(26 14) scale(1.7)"/><use href="#pine" x="66" y="52"/><use href="#pine" x="105" y="69"/><use href="#pine" transform="translate(446 13) scale(1.6)"/><use href="#pine" x="401" y="41"/><path d="M0 107q61 0 119 26t163 1q130-37 198-20v50H0z"/></g>
+  <path fill="#ab090d" d="M135 137l34-52h54l35 52z"/><path fill="#ff342a" d="M135 137l34-52 34 52z"/><path fill="#0e0304" d="M150 137l19-38 19 38z"/>
+  </g>
   <circle class="fire" cx="278" cy="125" r="42" fill="url(#warm)"/><path fill="#ffaf58" d="M267 135q-4-11 10-25-3 9 7 8 9 10 1 17z"/><path class="fire" fill="#fff1b9" d="M272 135l5-14 5 14zm9-32h2v3h-2zm8-7h2v3h-2z"/>
-  <path fill="#af7481" d="M300 130h19l-28 10 71 24h-80l-16-20z"/>
+  <g fill="#ff9b82"><path class="ash" d="M269 107h2v4h-2zm16 6h2v3h-2z"/><path class="ash" d="M280 113h2v3h-2zm10-10h2v4h-2z"/></g>
+  <path fill="#333" d="M300 130h19l-28 10 71 24h-80l-16-20z"/>
 </svg>

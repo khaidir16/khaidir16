@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="410" viewBox="0 0 90 123">
   <title>Cache · Kaset kenangan</title>
   <style>@keyframes blink{50%{opacity:.42}}@keyframes roll{to{transform:rotate(360deg)}}.led{animation:blink 3s infinite}@media(prefers-reduced-motion:no-preference){.reel{animation:roll 7s linear infinite}}</style>
-  <rect width="90" height="123" fill="#f1cfbc"/><path fill="#9a475f" d="M5 5h80v89H5z"/>
-  <circle cx="45" cy="47" r="31" fill="#df8074"/>
+  <style>text{fill:#ffe4df}circle{animation:blink 5s infinite -2s}g rect{fill:#090405}g path[fill]{fill:#d9b0aa}g path[fill]+path{fill:#8b040a}</style>
+  <rect width="90" height="123" fill="#170609"/><path fill="#390307" d="M5 5h80v89H5z"/>
+  <circle cx="45" cy="47" r="31" fill="#d30912"/>
   <g transform="rotate(-12 45 48)"><rect x="12" y="29" width="66" height="43" rx="4" fill="#271c39"/>
     <path fill="#f8daaf" d="M16 34h58v26H16z"/><path fill="#b44659" d="M16 42h58v13H16z"/><rect x="21" y="41" width="48" height="15" rx="7" fill="#201930"/>
     <path class="led" stroke="#ffb099" stroke-width="3" d="M39 48h12"/><g stroke="#fce5c6" stroke-width="3"><g transform="translate(30 48)"><path class="reel" d="M-5 0H5M0-5V5"/></g><g transform="translate(60 48)"><path class="reel" d="M-5 0H5M0-5V5"/></g></g></g>

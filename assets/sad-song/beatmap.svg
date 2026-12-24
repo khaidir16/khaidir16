@@ -3,13 +3,17 @@
   <desc>Bintang menunjukkan hari aktif. Mosaik senja, ombak dan bulan adalah hiasan.</desc>
   <style>
     text{font:bold 17px Consolas,monospace;fill:#f6e6de}.num{font:italic 48px Georgia,serif;fill:#ffdeb0}
-    .l1{color:#a5daff}.l2{color:#d5b7ff}.l3{color:#ffb49d}.l4{color:#ffe377}
+    .l1{color:#ff4141}.l2{color:#ff8174}.l3{color:#ffc3b9}.l4{color:#fff7f5}
+    #pad rect{fill:#060404;stroke:#ffc5bd}.num{fill:#ff4942}.glints{stroke:#ff3636}
+    @keyframes tide{50%{opacity:.4}}@keyframes trace{to{stroke-dashoffset:-300}}
+    .tide{animation:tide 5s infinite}#pad rect{animation:twinkle 4s infinite}
+    @keyframes twinkle{50%{stroke-opacity:.5}}
     @keyframes glimmer{50%{opacity:.32}}@keyframes pass{to{transform:translateX(905px)}}
-    .glints{animation:glimmer 5s infinite}@media(prefers-reduced-motion:no-preference){.light{animation:pass 12s linear infinite}}
+    .glints{animation:glimmer 5s infinite}@media(prefers-reduced-motion:no-preference){.light{animation:pass 12s linear infinite}.glints{stroke-dasharray:250 50;animation:trace 8s linear infinite}}
   </style>
   <defs>
-    <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#222c51"/><stop offset=".6" stop-color="#191d38"/><stop offset="1" stop-color="#64354f"/></linearGradient>
-    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#687ac0"/><stop offset=".33" stop-color="#d093ad"/><stop offset=".57" stop-color="#ffc389"/><stop offset=".6" stop-color="#ba657e"/><stop offset="1" stop-color="#6472ad"/></linearGradient>
+    <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#310305"/><stop offset=".6" stop-color="#090405"/><stop offset="1" stop-color="#490407"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#550507"/><stop offset=".33" stop-color="#9c060d"/><stop offset=".57" stop-color="#f72221"/><stop offset=".6" stop-color="#91040b"/><stop offset="1" stop-color="#440409"/></linearGradient>
     <pattern id="tile" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="12" height="12" rx="2" fill="white"/></pattern>
     <mask id="grid" maskUnits="userSpaceOnUse" x="0" y="0" width="742" height="98"><path d="M0 0h742v70h-14v28H0z" fill="url(#tile)"/></mask>
     <g id="pad"><rect width="12" height="12" rx="2" fill="#0b0d27" stroke="#ffecce"/><path fill="currentColor" d="M6 0l1.5 4 4.5.3-3.5 3 .9 4.2L6 9l-3.4 2.5.9-4.2L0 4.3 4.5 4z"/></g>
@@ -19,16 +23,16 @@
   <text x="30" y="89" class="num">136</text><text x="123" y="86">KONTRIBUSI</text>
   <text x="288" y="89" class="num">27</text><text x="355" y="86">HARI AKTIF</text>
   <path class="glints" fill="none" stroke="#ffc6a4" stroke-width="3" d="M510 71h35l6-10 8 24 6-14h18l8-24 9 46 8-22h51l7-12 8 23 7-11h26l7-19 9 40 8-21h57"/>
-  <rect y="108" width="820" height="163" fill="#12182e"/>
+  <rect y="108" width="820" height="163" fill="#070405"/>
   <g transform="translate(54 148)">
     <g transform="translate(0 -13)"><text x="14">Jan</text><text x="84">Feb</text><text x="140">Mar</text><text x="196">Apr</text><text x="252">Mei</text><text x="322">Jun</text><text x="378">Jul</text><text x="434">Agu</text><text x="504">Sep</text><text x="560">Okt</text><text x="630">Nov</text><text x="686">Des</text></g>
     <g text-anchor="end"><text x="-9" y="25">Sen</text><text x="-9" y="53">Rab</text><text x="-9" y="81">Jum</text></g>
     <g mask="url(#grid)">
       <rect width="742" height="98" fill="url(#sea)"/>
-      <path fill="#ffe5ad" d="M555 56a39 39 0 1 1 76 0z"/>
-      <path fill="#424c85" d="M0 26l63 12 49-19 55 37 61-20 65 18 42-16 65 18H0zM630 56l54-34 58 17v17z"/>
-      <path fill="#30385f" d="M0 10l59 30 40-10 80 54L0 92zM286 59l75-29 39 10 43-29 77 45-85 3z"/>
-      <path class="glints" fill="#ffdfbf" d="M91 8h14v14H91zm82 16h84v4h-84zm174-9h28v10h-28zM42 70h108v11H42zm515-10h72v8h-72zm14 14h44v8h-44zm-29 13h60v9h-60zM247 62h97v6h-97zm123 16h61v4h-61z"/>
+      <path fill="#ff7764" d="M555 56a39 39 0 1 1 76 0z"/>
+      <path fill="#60050b" d="M0 26l63 12 49-19 55 37 61-20 65 18 42-16 65 18H0zM630 56l54-34 58 17v17z"/>
+      <path fill="#360305" d="M0 10l59 30 40-10 80 54L0 92zM286 59l75-29 39 10 43-29 77 45-85 3z"/>
+      <path class="tide" fill="#ff9385" d="M91 8h14v14H91zm82 16h84v4h-84zm174-9h28v10h-28zM42 70h108v11H42zm515-10h72v8h-72zm14 14h44v8h-44zm-29 13h60v9h-60zM247 62h97v6h-97zm123 16h61v4h-61z"/>
       <path class="light" fill="#fff" opacity=".27" d="M-88 0h54l-33 98h-54z"/>
     </g>
     <g class="l1">
