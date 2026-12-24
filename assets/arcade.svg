@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="432" viewBox="0 0 480 144">
+  <title>RIXX Arcade · 3 babak, 12 koin</title>
+  <style>
+    @keyframes turn{50%{transform:scaleX(.18)}}
+    @keyframes backlight{50%{opacity:.52}}
+    .glow{animation:backlight 2.3s infinite}.delay{animation-delay:-1.15s}
+    @media(prefers-reduced-motion:no-preference){.coin{animation:turn 2.3s steps(5) infinite}}
+    @media(prefers-reduced-motion:reduce){.coin{animation:backlight 3s infinite}}
+  </style>
+  <defs>
+    <g id="coin"><g class="coin"><path fill="#d26440" d="M-8-15H8v4h5v24H8v5H-8v-5h-5v-24h5z"/><path fill="#ffda67" d="M-8-16H8v5h4v21H8v5H-8v-5h-4v-21h4z"/><path fill="#ff983f" d="M-6-10H6V9H-6z"/><path fill="#fffcb2" d="M-2-8h4V6h-4z"/></g></g>
+    <pattern id="lines" width="6" height="4" patternUnits="userSpaceOnUse"><path d="M0 3h6v1H0z" fill="#070e29" opacity=".22"/></pattern>
+  </defs>
+  <rect width="480" height="144" fill="#0d1736"/>
+  <g fill="none" stroke-width="3"><path stroke="#ff866e" d="M0 9h480M0 135h480"/><path stroke="#63f1d6" d="M0 16h480M0 128h480"/>
+    <path class="glow" stroke="#ffd678" stroke-dasharray="4 14" d="M0 28h480"/><path class="glow delay" stroke="#ffd678" stroke-dasharray="4 14" d="M0 116h480"/></g>
+  <g font-family="Consolas,monospace" text-anchor="middle" font-weight="bold">
+    <text x="241" y="80" font-size="43" fill="#d54b64">RIXX ARCADE</text><text x="240" y="76" font-size="43" fill="#fff1c4">RIXX ARCADE</text>
+    <text x="240" y="102" font-size="13" letter-spacing="3" fill="#73fbe3">03 BABAK / 12 KOIN</text>
+  </g>
+  <use xlink:href="#coin" x="49" y="70"/><use xlink:href="#coin" x="431" y="70"/>
+  <rect width="480" height="144" fill="url(#lines)"/>
+</svg>

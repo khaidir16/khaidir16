@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="480" viewBox="0 0 480 160" shape-rendering="crispEdges">
+  <title>GreenCart · EduTech · Klinik · PrintPro</title>
+  <style>
+    @keyframes lit{50%{opacity:.5}}
+    @keyframes cloud{to{transform:translateX(120px)}}
+    .neon{animation:lit 4.6s infinite}.other{animation-delay:-2.3s}
+    @media(prefers-reduced-motion:no-preference){.cloud{animation:cloud 40s linear infinite}}
+    @media(prefers-reduced-motion:reduce){.cloud{animation:lit 6s infinite}}
+    text{font:bold 13px Consolas,monospace;text-anchor:middle;fill:#fff8cf;letter-spacing:.4px}
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#122344"/><stop offset=".6" stop-color="#ff8873"/></linearGradient>
+    <pattern id="mist" width="120" height="32" patternUnits="userSpaceOnUse"><path fill="#ffbe95" opacity=".32" d="M6 21h14v-4h14v-4h17v4h7v4h18v2H6zm74-13h22v2H80z"/></pattern>
+    <pattern id="stripes" width="20" height="12" patternUnits="userSpaceOnUse"><path fill="#fff5ca" d="M0 0h10v12H0z"/></pattern>
+    <g id="store">
+      <path fill="#091025" d="M0 135V53h5V40h96v13h5v82z"/>
+      <path fill="currentColor" d="M3 131V56h5V43h90v13h5v75z"/>
+      <path fill="#121b33" d="M8 57h90v23H8zm0 32h90v42H8z"/>
+      <path fill="#f9ab70" d="M13 94h22v27H13zm25 0h22v27H38zm28 0h26v37H66z"/>
+      <path fill="#ffdd95" d="M13 94h22v16H13zm25 0h22v16H38zm28 0h26v16H66z"/>
+      <path fill="#233955" d="M69 116h4v5h-4zm9-22h2v16h-2z"/>
+      <path fill="url(#stripes)" d="M2 81h102v10H2z"/>
+    </g>
+    <g id="plant"><path fill="#16675a" d="M-2 0v-6h-5v-6h5v4h3v-9h4v6h4v5H4v6z"/><path fill="#c95148" d="M-6 0H7v8H-6z"/></g>
+  </defs>
+  <rect width="480" height="160" fill="url(#sky)"/>
+  <circle cx="238" cy="46" r="25" fill="#ffd395"/>
+  <path class="cloud" fill="url(#mist)" d="M-120 0h600v61h-600z"/>
+  <path fill="#283352" d="M0 130V29h25v20h46v17h32V32h16v39h85V57h34v10h96V32h15v27h80V44h31V27h20v103z"/>
+  <use xlink:href="#store" x="13" color="#48b999"/><use xlink:href="#store" x="129" color="#5396cd"/>
+  <use xlink:href="#store" x="245" color="#e2746a"/><use xlink:href="#store" x="361" color="#dc9b57"/>
+  <g shape-rendering="auto"><text x="66" y="73">GREENCART</text><text x="182" y="73">EDUTECH</text><text x="298" y="73">KLINIK</text><text x="414" y="73">PRINTPRO</text></g>
+  <use xlink:href="#plant" x="37" y="113"/><use xlink:href="#plant" x="61" y="113"/>
+  <path fill="#0e654e" d="M62 44V31H49V18h9v4h7v6h4v-8h14v10h-5v5H67v9z"/>
+  <path class="neon" fill="#a7ef9e" d="M52 20h6v4h5v6h-6v-4h-5zm19 3h9v5h-9z"/>
+  <path fill="#fff0bd" d="M165 21h13v3h8v-3h13v20h-13v3h-8v-3h-13z"/><path fill="#5795ca" d="M181 24h2v17h-2z"/>
+  <path fill="#132847" d="M280 16h36v32h-36z"/><path class="neon other" fill="#ff886b" d="M293 19h10v8h10v9h-10v9h-10v-9h-10v-9h10z"/>
+  <path fill="#162540" d="M393 22h42v22h-42z"/><path fill="#fff2bd" d="M401 14h26v14h-26zm-2 21h30v12h-30z"/><path fill="#de8163" d="M403 38h21v2h-21zm0 4h13v2h-13z"/>
+  <path fill="#10192e" d="M0 135h480v25H0z"/><path fill="#8196aa" d="M0 135h480v3H0z"/>
+  <path class="neon" stroke="#ffce88" stroke-width="2" stroke-dasharray="27 19" d="M0 151h480"/>
+</svg>

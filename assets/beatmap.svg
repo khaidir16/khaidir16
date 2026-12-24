@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1640" height="660" viewBox="0 0 820 330" role="img">
+  <title>RIXX · 136 kontribusi dalam 27 hari aktif, 21 Desember 2025 sampai 24 Desember 2026</title>
+  <style>
+    text{font:bold 16px Consolas,monospace;fill:#bfd7ed}
+    .number{font-size:48px;fill:#fff2cb}.label{fill:#6ff6e1;letter-spacing:1.4px}
+    .l1{color:#639cff}.l2{color:#48edd8}.l3{color:#ffdb65}.l4{color:#ff607e}
+    @keyframes glow{50%{opacity:.36}}
+    @keyframes play{0%,4%{transform:translateX(0)}96%,100%{transform:translateX(728px)}}
+    @keyframes bars{50%{transform:scaleY(.55)}}
+    .pulse{animation:glow 3s ease-in-out infinite}.delay{animation-delay:-1.5s}
+    @media(prefers-reduced-motion:no-preference){.cursor{animation:play 24s linear infinite}.wave{animation:bars 1.1s infinite}.echo{animation-delay:-.55s}}
+    @media(prefers-reduced-motion:reduce){.cursor{transform:translateX(728px)}.wave{animation:glow 3.5s infinite}}
+  </style>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".4"><stop stop-color="#172d50"/><stop offset=".6" stop-color="#0a1228"/><stop offset="1" stop-color="#24203a"/></linearGradient>
+    <pattern id="off" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect y="2" width="11" height="11" rx="2" fill="#080f20"/>
+      <rect width="11" height="11" rx="2" fill="#273957"/><path stroke="#364d6a" d="M2 1h7"/>
+    </pattern>
+    <g id="pad"><rect y="2" width="11" height="11" rx="2" fill="currentColor" opacity=".36"/><rect width="11" height="10" rx="2" fill="currentColor"/><path d="M2 1.5h7" stroke="white" opacity=".7"/></g>
+    <g id="peak"><rect x="-4" y="-4" width="19" height="19" rx="4" fill="none" stroke="#ff6282" stroke-width="2"/></g>
+  </defs>
+  <rect width="820" height="330" rx="14" fill="url(#night)"/>
+  <path fill="#0b152b" d="M0 108h820v164H0z"/>
+  <text x="30" y="33" class="label">RIXX FM / BEAT MAP</text>
+  <text x="30" y="88" class="number">136</text><text x="134" y="85">KONTRIBUSI</text>
+  <text x="278" y="88" class="number">27</text><text x="348" y="85">HARI AKTIF</text>
+  <text text-anchor="end" x="789" y="33">21 DES 2025 — 24 DES 2026</text>
+  <g transform="translate(526 72)" fill="none" stroke-width="6">
+    <path class="wave" stroke="#629aff" d="M0-5V5M10-8V8M20-14V14M30-4V4M40-18V18M50-9V9M60-5V5"/>
+    <path class="wave echo" stroke="#48edd8" d="M70-9V9M80-14V14M90-21V21M100-8V8M110-5V5M120-16V16M130-10V10"/>
+    <path class="wave" stroke="#ffdb65" d="M140-4V4M150-15V15M160-9V9M170-18V18M180-15V15M190-6V6"/>
+    <path class="wave echo" stroke="#ff607e" d="M200-9V9M210-19V19M220-8V8M230-23V23M240-14V14M250-7V7M260-4V4"/>
+  </g>
+  <g transform="translate(54 148)">
+    <g transform="translate(0 -13)"><text x="14">Jan</text><text x="84">Feb</text><text x="140">Mar</text><text x="196">Apr</text><text x="252">Mei</text><text x="322">Jun</text><text x="378">Jul</text><text x="434">Agu</text><text x="504">Sep</text><text x="560">Okt</text><text x="630">Nov</text><text x="686">Des</text></g>
+    <g text-anchor="end"><text x="-9" y="25">Sen</text><text x="-9" y="53">Rab</text><text x="-9" y="81">Jum</text></g>
+    <path d="M0 0h742v70h-14v28H0z" fill="url(#off)"/>
+    <!-- Sunday first, 14 units per day. Only the nonzero cells are overlaid. -->
+    <g class="l1">
+      <use xlink:href="#pad" x="14" y="70"/><use xlink:href="#pad" x="70" y="56"/><use xlink:href="#pad" x="70" y="70"/>
+      <use xlink:href="#pad" x="266" y="84"/><use xlink:href="#pad" x="350" y="84"/><use xlink:href="#pad" x="420" y="84"/>
+      <use xlink:href="#pad" x="434" y="0"/><use xlink:href="#pad" x="434" y="56"/>
+      <use xlink:href="#pad" x="448" y="14"/><use xlink:href="#pad" x="448" y="28"/><use xlink:href="#pad" x="462" y="14"/>
+      <use xlink:href="#pad" x="476" y="56"/><use xlink:href="#pad" x="476" y="70"/><use xlink:href="#pad" x="490" y="0"/>
+      <use xlink:href="#pad" x="686" y="42"/><use xlink:href="#pad" x="700" y="14"/><use xlink:href="#pad" x="700" y="56"/><use xlink:href="#pad" x="700" y="70"/><use xlink:href="#pad" x="728" y="42"/>
+    </g>
+    <g class="l2"><use xlink:href="#pad" x="420" y="70"/><use xlink:href="#pad" x="434" y="70"/><use xlink:href="#pad" x="686" y="56"/><use xlink:href="#pad" x="714" y="42"/></g>
+    <g class="l3"><use xlink:href="#pad" x="462" y="28"/><use xlink:href="#pad" x="714" y="70"/></g>
+    <g class="l4"><use xlink:href="#pad" x="714" y="56"/><use xlink:href="#pad" x="728" y="56"/></g>
+    <use xlink:href="#peak" class="pulse" x="714" y="56"/><use xlink:href="#peak" class="pulse delay" x="728" y="56"/>
+    <path stroke="#425574" stroke-width="2" d="M0 111H740"/>
+    <g class="cursor"><path fill="#fff6ca" d="M-6 99h4v4h15v-4h4v18h-23z"/><path fill="#0a1532" d="M-2 107h4v6h-4zm11 0h4v6H9z"/></g>
+  </g>
+  <text x="30" y="308">1 KOTAK = 1 HARI</text>
+  <g transform="translate(550 292) scale(1.5)"><rect width="11" height="11" rx="2" fill="#354867"/><use class="l1" xlink:href="#pad" x="18"/><use class="l2" xlink:href="#pad" x="36"/><use class="l3" xlink:href="#pad" x="54"/><use class="l4" xlink:href="#pad" x="72"/></g>
+  <text x="532" y="307" text-anchor="end">SEPI</text><text x="692" y="307">RAMAI</text>
+</svg>

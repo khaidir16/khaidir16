@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="486" viewBox="0 0 480 162" shape-rendering="crispEdges">
+  <title>Encore · DJ pulang saat fajar</title>
+  <style>
+    @keyframes nap{50%{transform:translateY(2px)}}
+    @keyframes dream{0%{opacity:0}40%{opacity:1}100%{transform:translate(15px,-20px);opacity:0}}
+    @keyframes soft{50%{opacity:.5}}
+    .sleep{animation:nap 3.8s ease-in-out infinite}
+    @media(prefers-reduced-motion:no-preference){.dream{animation:dream 3.8s infinite}}
+    @media(prefers-reduced-motion:reduce){.dream{animation:soft 4s infinite}}
+  </style>
+  <defs>
+    <linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#265a7c"/><stop offset=".54" stop-color="#ff9d73"/><stop offset="1" stop-color="#ffdf84"/></linearGradient>
+    <pattern id="sea" width="58" height="11" patternUnits="userSpaceOnUse"><path fill="#ffce90" d="M0 2h23v2H0zm29 5h13v1H29z"/></pattern>
+  </defs>
+  <rect width="480" height="162" fill="url(#dawn)"/>
+  <circle cx="81" cy="93" r="38" fill="#fff3bb"/>
+  <path fill="#ffb777" d="M35 77h96v3H35zm0 9h96v5H35z"/>
+  <path fill="#527893" d="M0 97h480v65H0z"/><path fill="url(#sea)" d="M0 99h480v51H0z"/>
+  <path fill="#152840" d="M0 151h84v-7h64v-9h193v8h60v7h79v12H0z"/>
+  <path fill="#0b162e" d="M126 76h228v72H126z"/><path fill="#6be0cd" d="M132 82h216v50H132z"/><path fill="#ffdd9c" d="M132 82h216v13H132z"/>
+  <rect x="148" y="91" width="184" height="36" rx="18" fill="#121c35"/>
+  <circle cx="168" cy="109" r="12" fill="#ffd87e"/><circle cx="312" cy="109" r="12" fill="#ffd87e"/>
+  <path stroke="#152541" stroke-width="5" d="M159 109h18m-9-9v18m135-9h18m-9-9v18"/>
+  <text x="240" y="115" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="16" fill="#fff1b9">ENCORE</text>
+  <g class="sleep">
+    <path fill="#0a142a" d="M156 77V50h8V40h16V30h57v6h19v12h16V29h9v7h8v8h22v-8h8v-7h9v37h-9v11z"/>
+    <path fill="#283253" d="M165 60V47h19v-9h42v6h-26v8h-20v8zM278 50h44v18h-44z"/>
+    <path fill="#ffcd90" d="M282 58h10v3h-10zm25 0h10v3h-10zm-57 12h18v7h-18zm-101-4h13v9h-13z"/>
+    <path fill="#f29785" d="M297 63h5v3h-5z"/>
+  </g>
+  <g class="dream" fill="#fff4c1" font-family="monospace" font-weight="bold"><text x="340" y="57" font-size="14">z</text><text x="353" y="45" font-size="19">Z</text><text x="373" y="35" font-size="23">Z</text></g>
+</svg>

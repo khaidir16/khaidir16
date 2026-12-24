@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="516" viewBox="0 0 480 172">
+  <title>RIXX FM · MusikKu</title>
+  <style>
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes bass{20%{transform:scale(.89)}}
+    @keyframes light{50%{opacity:.4}}
+    .led{animation:light 1.84s infinite}.offset{animation-delay:-.92s}
+    @media(prefers-reduced-motion:no-preference){.reel{animation:spin 4s linear infinite}.cone{animation:bass .92s infinite}}
+    @media(prefers-reduced-motion:reduce){.cone{animation:light 4.6s infinite}}
+  </style>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#101633"/><stop offset="1" stop-color="#cb495c"/></linearGradient>
+    <pattern id="brick" width="42" height="16" patternUnits="userSpaceOnUse"><path stroke="#0c1532" fill="none" d="M0 0H42M0 8H42M21 0v8M0 8v8"/></pattern>
+    <g id="speaker"><circle r="54" fill="#0c1229" stroke="#5a6789" stroke-width="3"/><circle r="47" fill="#1e2e4c" stroke="#fa845d" stroke-width="2"/><circle r="40" stroke="#070f27" stroke-width="7" fill="#354466"/>
+      <g class="cone"><circle r="30" fill="#0c1531" stroke="#6af0d2" stroke-width="2"/><circle r="21" fill="#203355"/>
+        <path fill="#ffcc7d" d="M-14-11h4v4h20v-4h4V8h-4v3h-20V8h-4z"/><path fill="#101c35" d="M-9-2h4v6h-4zm14 0h4v6H5z"/>
+      </g>
+    </g>
+    <g id="hub"><circle r="10" fill="#fff2c5"/><path class="reel" stroke="#192646" stroke-width="4" d="M-8 0H8M0-8V8"/></g>
+    <pattern id="vent" width="5" height="12" patternUnits="userSpaceOnUse"><path stroke="#677695" stroke-width="2" d="M0 0v12"/></pattern>
+  </defs>
+  <rect width="480" height="172" fill="url(#wall)"/><rect width="480" height="151" fill="url(#brick)" opacity=".48"/>
+  <path stroke="#7fead7" stroke-width="3" d="M48 55 155 3M432 55 325 3"/>
+  <path stroke="#10152c" stroke-width="12" fill="none" d="M138 44V14h204v30"/>
+  <path fill="#10152c" d="M0 155h480v17H0zM24 39h432v121H24z"/>
+  <rect x="20" y="32" width="440" height="122" rx="6" fill="#273958" stroke="#7388a1" stroke-width="3"/>
+  <use xlink:href="#speaker" x="85" y="93"/><use xlink:href="#speaker" x="395" y="93"/>
+  <rect x="148" y="43" width="184" height="44" fill="#0a132d"/>
+  <text x="240" y="73" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="24" fill="#fff1be">MUSIKKU</text>
+  <path class="led" fill="#62f6db" d="M156 60h4v12h-4zm7-6h4v23h-4zm7 9h4v7h-4z"/>
+  <path class="led offset" fill="#ff9176" d="M306 60h4v12h-4zm7-6h4v23h-4zm7 9h4v7h-4z"/>
+  <path fill="#fd8a6a" d="M168 92h144v43H168z"/><path fill="#ffe3a6" d="M168 95h144v7H168z"/>
+  <rect x="186" y="101" width="108" height="29" rx="14" fill="#081324"/>
+  <use xlink:href="#hub" x="203" y="115"/><use xlink:href="#hub" x="277" y="115"/>
+  <path fill="#54ddcc" d="M221 111h38v9h-38z"/><path fill="url(#vent)" d="M150 139h180v8H150z"/>
+</svg>
