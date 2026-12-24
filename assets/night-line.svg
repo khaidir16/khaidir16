@@ -16,7 +16,7 @@
     text{font:bold 13px Consolas,'Courier New',monospace;fill:#102034;text-anchor:middle;letter-spacing:1px}
   </style>
   <defs>
-    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#081631"/><stop offset=".45" stop-color="#265577"/><stop offset=".8" stop-color="#fd9e7a"/></linearGradient>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#261187"/><stop offset=".2" stop-color="#7429e7"/><stop offset=".43" stop-color="#ff3988"/><stop offset=".8" stop-color="#ffbd36"/></linearGradient>
     <linearGradient id="light"><stop stop-color="#fff3be" stop-opacity=".7"/><stop offset="1" stop-color="#ffe198" stop-opacity="0"/></linearGradient>
     <pattern id="city" width="160" height="115" patternUnits="userSpaceOnUse">
       <path fill="#142643" d="M0 112V54h8V38h6v-8h2v8h6v24h12V47h11v6h9V29h3v-8h2v8h5v20h9v15h12V45h12V32h13v26h17V44h8V34h7v10h6v10h12v58Z"/>
@@ -51,11 +51,11 @@
     <path fill="#68e1d8" d="M0 106h480v2H0z"/>
     <path class="track" fill="url(#rail)" d="M0 109h504v10H0z"/>
     <g class="train">
-      <use xlink:href="#car" x="13" color="#5bdcc6"/><use xlink:href="#car" x="117" color="#fdb277"/>
-      <use xlink:href="#car" x="221" color="#ff8782"/><use xlink:href="#car" x="325" color="#80c6fa"/>
+      <use xlink:href="#car" x="13" color="#2fffaf"/><use xlink:href="#car" x="117" color="#ffdf32"/>
+      <use xlink:href="#car" x="221" color="#ff7799"/><use xlink:href="#car" x="325" color="#48e8ff"/>
       <path fill="#0b132b" d="M420 54h16v4h6v6h5v10h6v8h4v16h-37z"/>
       <path fill="#ffe5b8" d="M420 59h16v5h4v9h5v7h7v15h-32z"/>
-      <path fill="#80c6fa" d="M420 81h32v14h-32z"/>
+      <path fill="#48e8ff" d="M420 81h32v14h-32z"/>
       <path fill="#1b324b" d="M426 65h12v5h2v6h-14z"/>
       <path class="lights" fill="url(#light)" d="M451 85l29-12v29l-29-12z"/>
       <path fill="#fff5b3" d="M449 85h6v5h-6z"/>

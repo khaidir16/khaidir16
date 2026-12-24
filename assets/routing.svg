@@ -9,14 +9,21 @@
     text{font:bold 19px Consolas,monospace;fill:#fff1c3;text-anchor:middle}
   </style>
   <defs>
+    <linearGradient id="club" x2="0" y2="1"><stop stop-color="#3b0cb3"/><stop offset=".55" stop-color="#ce10b0"/><stop offset="1" stop-color="#ff664f"/></linearGradient>
+    <linearGradient id="stage"><stop stop-color="#00fff7"/><stop offset=".42" stop-color="#ffff59"/><stop offset=".75" stop-color="#ff51aa"/><stop offset="1" stop-color="#38eaff"/></linearGradient>
+    <pattern id="fans" width="50" height="32" patternUnits="userSpaceOnUse" y="103"><path fill="#200f54" d="M0 32V20h6v-9h7v9h5v-6h-3V6h4v6h4v11h6v-6h-4v-6h3v4h5V8h7v8h3v-6h4v11h3v11z"/><path fill="#6fffe4" d="M14 0h5v6h-5z"/><path fill="#fff450" d="M43 3h4v7h-4z"/></pattern>
     <g id="rack"><rect width="65" height="33" rx="5" fill="#1d3153" stroke="currentColor" stroke-width="2"/><path fill="#0c1731" d="M31 6h28v21H31z"/><path stroke="#516585" stroke-width="2" d="M34 10h22M34 16h22M34 22h22"/><path class="lamp" fill="currentColor" d="M34 8h5v4h-5zm0 6h5v4h-5zm0 6h5v4h-5z"/></g>
     <path id="link" d="M210 67H113V23H81M210 67H81M210 67H113v44H81M270 67H397"/>
   </defs>
-  <rect width="480" height="135" fill="#101931"/>
-  <g fill="none" stroke-width="3"><use xlink:href="#link" stroke="#344665"/><use class="signal" xlink:href="#link" stroke="#86f6e6" stroke-dasharray="9 33"/></g>
+  <rect width="480" height="135" fill="url(#club)"/>
+  <path class="lamp" fill="#ff89fc" opacity=".5" d="M97 0h42l101 96zM179 0h34l27 96zM348 0h45L240 96zM464 0h16v14L240 96z"/>
+  <path fill="#40fcff" opacity=".48" d="M76 0h4l269 127zM315 0h10L156 128zM428 0h6L200 127z"/>
+  <path fill="url(#fans)" d="M88 103h392v32H88z"/>
+  <g fill="none"><use xlink:href="#link" stroke="#3a1458" stroke-width="7"/><use class="signal" xlink:href="#link" stroke="#86fff6" stroke-width="4" stroke-dasharray="9 33"/></g>
   <use xlink:href="#rack" x="16" y="7" color="#67e8cd"/><use xlink:href="#rack" x="16" y="51" color="#ffba63"/><use xlink:href="#rack" x="16" y="95" color="#ff808f"/>
   <text x="32" y="30">A</text><text x="32" y="74">B</text><text x="32" y="118">C</text>
-  <circle cx="240" cy="67" r="41" fill="#14344a" stroke="#406588" stroke-width="2"/>
+  <circle cx="240" cy="67" r="46" fill="#440863" stroke="url(#stage)" stroke-width="8" stroke-dasharray="5 3"/>
+  <circle cx="240" cy="67" r="41" fill="#6b15ae" stroke="#fdff6f" stroke-width="2"/>
   <circle cx="240" cy="67" r="34" fill="#0a1229" stroke="#50d5c3" stroke-width="3"/>
   <path fill="#ffd37d" d="M219 49h7v7h28v-7h7v32h-7v6h-28v-6h-7z"/><path fill="#101731" d="M225 64h6v10h-6zm24 0h6v10h-6zm-11 10h4v4h-4z"/>
   <path fill="#fa8068" d="M387 39h69v56h-69z"/><path fill="#0b162b" d="M393 45h57v44h-57z"/>

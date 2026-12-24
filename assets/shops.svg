@@ -9,7 +9,7 @@
     text{font:bold 13px Consolas,monospace;text-anchor:middle;fill:#fff8cf;letter-spacing:.4px}
   </style>
   <defs>
-    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#122344"/><stop offset=".6" stop-color="#ff8873"/></linearGradient>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#184eff"/><stop offset=".34" stop-color="#46dcff"/><stop offset=".6" stop-color="#ffce63"/></linearGradient>
     <pattern id="mist" width="120" height="32" patternUnits="userSpaceOnUse"><path fill="#ffbe95" opacity=".32" d="M6 21h14v-4h14v-4h17v4h7v4h18v2H6zm74-13h22v2H80z"/></pattern>
     <pattern id="stripes" width="20" height="12" patternUnits="userSpaceOnUse"><path fill="#fff5ca" d="M0 0h10v12H0z"/></pattern>
     <g id="store">
@@ -27,8 +27,8 @@
   <circle cx="238" cy="46" r="25" fill="#ffd395"/>
   <path class="cloud" fill="url(#mist)" d="M-120 0h600v61h-600z"/>
   <path fill="#283352" d="M0 130V29h25v20h46v17h32V32h16v39h85V57h34v10h96V32h15v27h80V44h31V27h20v103z"/>
-  <use xlink:href="#store" x="13" color="#48b999"/><use xlink:href="#store" x="129" color="#5396cd"/>
-  <use xlink:href="#store" x="245" color="#e2746a"/><use xlink:href="#store" x="361" color="#dc9b57"/>
+  <use xlink:href="#store" x="13" color="#18ef9d"/><use xlink:href="#store" x="129" color="#4274ff"/>
+  <use xlink:href="#store" x="245" color="#ff3d68"/><use xlink:href="#store" x="361" color="#ffba16"/>
   <g shape-rendering="auto"><text x="66" y="73">GREENCART</text><text x="182" y="73">EDUTECH</text><text x="298" y="73">KLINIK</text><text x="414" y="73">PRINTPRO</text></g>
   <use xlink:href="#plant" x="37" y="113"/><use xlink:href="#plant" x="61" y="113"/>
   <path fill="#0e654e" d="M62 44V31H49V18h9v4h7v6h4v-8h14v10h-5v5H67v9z"/>

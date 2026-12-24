@@ -8,14 +8,18 @@
     @media(prefers-reduced-motion:reduce){.coin{animation:backlight 3s infinite}}
   </style>
   <defs>
+    <linearGradient id="cabinet" x2="1" y2=".35"><stop stop-color="#ff305d"/><stop offset=".27" stop-color="#be159d"/><stop offset=".55" stop-color="#5320cb"/><stop offset=".85" stop-color="#1348d5"/><stop offset="1" stop-color="#00cadd"/></linearGradient>
+    <pattern id="tiles" width="24" height="24" patternUnits="userSpaceOnUse"><path fill="#fff" opacity=".1" d="M0 0h12v12H0zm12 12h12v12H12z"/></pattern>
     <g id="coin"><g class="coin"><path fill="#d26440" d="M-8-15H8v4h5v24H8v5H-8v-5h-5v-24h5z"/><path fill="#ffda67" d="M-8-16H8v5h4v21H8v5H-8v-5h-4v-21h4z"/><path fill="#ff983f" d="M-6-10H6V9H-6z"/><path fill="#fffcb2" d="M-2-8h4V6h-4z"/></g></g>
     <pattern id="lines" width="6" height="4" patternUnits="userSpaceOnUse"><path d="M0 3h6v1H0z" fill="#070e29" opacity=".22"/></pattern>
   </defs>
-  <rect width="480" height="144" fill="#0d1736"/>
+  <rect width="480" height="144" fill="url(#cabinet)"/>
+  <rect width="480" height="144" fill="url(#tiles)"/>
+  <path fill="#241054" stroke="#ffb7ec" stroke-width="2" d="M75 62h9V46h12v-9h288v9h12v16h9v19h-9v16h-12v11H96V97H84V81h-9z"/>
   <g fill="none" stroke-width="3"><path stroke="#ff866e" d="M0 9h480M0 135h480"/><path stroke="#63f1d6" d="M0 16h480M0 128h480"/>
     <path class="glow" stroke="#ffd678" stroke-dasharray="4 14" d="M0 28h480"/><path class="glow delay" stroke="#ffd678" stroke-dasharray="4 14" d="M0 116h480"/></g>
   <g font-family="Consolas,monospace" text-anchor="middle" font-weight="bold">
-    <text x="241" y="80" font-size="43" fill="#d54b64">RIXX ARCADE</text><text x="240" y="76" font-size="43" fill="#fff1c4">RIXX ARCADE</text>
+    <text x="241" y="80" font-size="40" fill="#fa277b">RIXX ARCADE</text><text x="240" y="76" font-size="40" fill="#fff58b">RIXX ARCADE</text>
     <text x="240" y="102" font-size="13" letter-spacing="3" fill="#73fbe3">03 BABAK / 12 KOIN</text>
   </g>
   <use xlink:href="#coin" x="49" y="70"/><use xlink:href="#coin" x="431" y="70"/>
