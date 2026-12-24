@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 480 120">
+  <title>Frekuensi yang hilang · RIXXRIXX</title>
+  <style>@keyframes pulse{50%{opacity:.35}}@keyframes seek{to{transform:translateX(448px)}}.wave{animation:pulse 4s infinite}@media(prefers-reduced-motion:no-preference){.needle{animation:seek 9s steps(8) infinite}}</style>
+  <defs><linearGradient id="tape"><stop stop-color="#914158"/><stop offset=".48" stop-color="#533956"/><stop offset="1" stop-color="#264467"/></linearGradient>
+    <pattern id="film" width="56" height="120" patternUnits="userSpaceOnUse" x="16"><rect x="3" y="18" width="50" height="68" fill="#171b34"/><path fill="#e8bbad" d="M6 6h11v6H6zm17 0h11v6H23zm17 0h11v6H40z"/></pattern>
+  </defs>
+  <rect width="480" height="120" fill="url(#tape)"/><rect x="16" width="448" height="120" fill="url(#film)"/>
+  <g text-anchor="middle" font-family="monospace" font-weight="bold"><text x="44 100 156 212 268 324 380 436" y="58" font-size="35" fill="#ffdebb">RIXXRIXX</text><text x="44 100 156 212 268 324 380 436" y="78" font-size="14" fill="#abcfeb">12345678</text></g>
+  <path class="needle" d="M19 18h50v68H19z" fill="none" stroke="#ff8d90" stroke-width="2"/>
+  <path class="wave" fill="none" stroke="#facbac" stroke-width="2" d="M16 103h37l6-8 6 12 3-6 4 12 6-10h73l5-9 6 14 4-5h83l8-10 7 19 4-9h55l6-8 5 13 6-5h60l7-9 6 17 5-8h46"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="480" viewBox="0 0 480 160">
+  <title>Konser terakhir · Panggung dan tiga server</title>
+  <style>text{font:bold 18px monospace;text-anchor:middle;fill:#fff0cc}@keyframes lights{50%{opacity:.38}}@keyframes cable{to{stroke-dashoffset:-80}}.spot{animation:lights 4s infinite}.other{animation-delay:-2s}@media(prefers-reduced-motion:no-preference){.signal{animation:cable 5s linear infinite}}</style>
+  <defs>
+    <linearGradient id="stage" x2="0" y2="1"><stop stop-color="#131831"/><stop offset=".7" stop-color="#67436e"/><stop offset="1" stop-color="#c36577"/></linearGradient>
+    <g id="amp"><rect x="-31" y="-22" width="62" height="57" rx="4" fill="#15162a" stroke="currentColor" stroke-width="2"/><circle r="17" fill="#36314f" stroke="currentColor"/><path stroke="currentColor" stroke-width="2" d="M-18 26h36"/></g>
+    <pattern id="crowd" width="47" height="30" patternUnits="userSpaceOnUse" y="130"><circle cx="12" cy="11" r="7"/><circle cx="36" cy="17" r="8"/><path d="M0 29Q12 2 22 26L20 0l5 16 8 9h14v7H0z"/></pattern>
+  </defs>
+  <rect width="480" height="160" fill="url(#stage)"/>
+  <path class="spot" fill="#a578a9" d="M0 0h16l116 126H32zm460 0h20l-45 126H330z"/><path class="spot other" fill="#e59c8d" d="M179 0h6l103 127H184zm116 0h6l-20 127H179z"/>
+  <path class="signal" stroke="#ffd69a" stroke-width="2" stroke-dasharray="8 8" fill="none" d="M77 87h68V31h74m42 0h74v56h74M240 31v63"/>
+  <circle cx="240" cy="31" r="23" fill="#191c36"/><path fill="#ffe2b7" d="M226 18l7 6h14l7-6v22l-6 4h-16l-6-4z"/><path stroke="#341a38" stroke-width="3" d="M233 30v6m14-6v6"/>
+  <use href="#amp" x="77" y="87" color="#96e1dd"/><use href="#amp" x="240" y="87" color="#ffcb8f"/><use href="#amp" x="403" y="87" color="#ff9eaa"/>
+  <text x="77" y="93">A</text><text x="240" y="93">B</text><text x="403" y="93">C</text>
+  <path fill="#131629" d="M0 123h480v37H0z"/><path fill="url(#crowd)" d="M0 130h480v30H0z"/>
+</svg>

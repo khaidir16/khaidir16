@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="555" viewBox="0 0 480 185">
+  <title>MusikKu · Dua cangkir, satu jendela</title>
+  <style>
+    @keyframes rain{to{transform:translateY(72px)}}@keyframes mist{50%{opacity:.16}}@keyframes rise{50%{transform:translateY(-6px)}}
+    .steam{animation:mist 4s infinite}.delay{animation-delay:-1.8s}
+    @media(prefers-reduced-motion:no-preference){.rain{animation:rain 2.4s linear infinite}.air{animation:rise 4s infinite}}
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0c1b40"/><stop offset=".6" stop-color="#446490"/><stop offset="1" stop-color="#cb8090"/></linearGradient>
+    <radialGradient id="bulb"><stop stop-color="#fff5cd"/><stop offset=".45" stop-color="#fda76e" stop-opacity=".72"/><stop offset="1" stop-color="#ff856a" stop-opacity="0"/></radialGradient>
+    <pattern id="rain" width="57" height="72" patternUnits="userSpaceOnUse"><path stroke="#cbdbf3" opacity=".35" d="M4 7v32m26-29v10m15 21v21M9 51v13m12-30v6"/></pattern>
+    <g id="mug"><path fill="none" stroke="currentColor" stroke-width="4" d="M-14-22q-22-6-16 10 4 8 17 8"/><path fill="currentColor" d="M-19-26h38q1 26-12 26H-8q-12 0-11-26"/><ellipse cy="-26" rx="19" ry="4" fill="#fff1d7"/><ellipse cy="-25" rx="16" ry="2.6" fill="#613d47"/></g>
+  </defs>
+  <rect width="480" height="185" fill="url(#sky)"/>
+  <path fill="#202745" d="M0 150V67h31v29h27V54h8V39h3v15h17v44h28V75h29v58h182V81h36V55h23v34h10V40h25v65h16V75h45v75z"/>
+  <g fill="url(#bulb)"><circle cx="28" cy="99" r="26"/><circle cx="74" cy="85" r="16"/><circle cx="111" cy="115" r="21"/><circle cx="346" cy="100" r="23"/><circle cx="435" cy="127" r="35"/></g>
+  <path class="rain" fill="url(#rain)" d="M0-72h480v220H0z"/>
+  <path fill="#13172b" d="M0 0h480v8H0zM92 0h9v148h-9zm287 0h9v148h-9zM0 141h480v44H0z"/>
+  <path fill="#794e5f" d="M0 144h480v6H0zm6 12h90v2H6zm310 10h140v2H316z"/>
+  <rect x="131" y="41" width="218" height="106" rx="9" fill="#33243c" stroke="#bf8182" stroke-width="3"/>
+  <rect x="141" y="52" width="198" height="60" rx="4" fill="#17182e"/>
+  <text x="240" y="91" fill="#ffdcad" font-size="31" font-family="Georgia,serif" text-anchor="middle" font-style="italic">MusikKu</text>
+  <path class="steam" d="M155 75v14m5-19v24m5-17v11m149-13v14m5-19v24m5-17v11" stroke="#f99e91" stroke-width="3"/>
+  <path stroke="#d89485" d="M181 125h117m-117 5h117m-117 5h117"/><circle cx="155" cy="130" r="9" fill="#ffdfa9"/><circle cx="324" cy="130" r="9" fill="#a5d7de"/>
+  <use href="#mug" x="84" y="162" color="#e89487"/><use href="#mug" transform="translate(389 153) scale(-.85 .85)" color="#96b8cd"/>
+  <g class="air" fill="none" stroke="#ffe6d4" stroke-width="1.6"><path class="steam" d="M79 128q5-8-1-16t1-19"/><path class="steam delay" d="M87 126q8-8 2-16"/></g>
+</svg>

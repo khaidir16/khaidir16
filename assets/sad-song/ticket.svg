@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="312" viewBox="0 0 600 130">
+  <title>Khaidir · Web, mobile, data · Tiket kereta malam</title>
+  <style>text{font:bold 15px Consolas,monospace;fill:#322844}@keyframes ink{50%{opacity:.58}}.stamp{animation:ink 5s infinite}</style>
+  <defs>
+    <linearGradient id="paper"><stop stop-color="#ffdcbd"/><stop offset=".68" stop-color="#fff0d7"/><stop offset="1" stop-color="#dfb6b3"/></linearGradient>
+    <pattern id="bar" width="15" height="28" patternUnits="userSpaceOnUse"><path stroke="#47324a" stroke-width="2" d="M1 0v28m4 0V0m8 0v28"/><path stroke="#47324a" stroke-width="4" d="M9 0v28"/></pattern>
+  </defs>
+  <path fill="url(#paper)" d="M0 4h466a8 8 0 0 0 16 0h118v48a13 13 0 0 0 0 26v48H482a8 8 0 0 0-16 0H0V78a13 13 0 0 0 0-26z"/>
+  <path stroke="#966472" stroke-dasharray="4 4" d="M474 14v102"/>
+  <text x="29" y="48" style="font:italic 36px Georgia,serif">Khaidir</text><text x="446" y="43" text-anchor="end">WEB / MOBILE / DATA</text>
+  <path stroke="#a6707a" d="M28 61h418"/>
+  <text x="29" y="87">TypeScript · JavaScript · React · Node.js · PHP</text>
+  <text x="29" y="110">Python · Dart · Flutter · HTML · Redis · Docker</text>
+  <g transform="rotate(-7 536 46)" class="stamp"><rect x="495" y="22" width="81" height="43" rx="5" stroke="#ac445c" stroke-width="2" fill="none"/><text x="535" y="51" text-anchor="middle" style="fill:#ac445c;font-size:23px">RIXX</text></g>
+  <rect x="498" y="82" width="78" height="28" fill="url(#bar)"/>
+</svg>

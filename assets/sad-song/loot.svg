@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="384" viewBox="0 0 480 128">
+  <title>Barang bawaan · Powerbank, kamera, jaket dan tenda</title>
+  <style>text{font:bold 15px monospace;text-anchor:middle;fill:#2e2640}.score{font-size:14px}@keyframes glow{50%{opacity:.34}}.flash{animation:glow 3.5s infinite}</style>
+  <rect width="480" height="128" fill="#161b33"/>
+  <path fill="#f3d1b4" d="M3 4h114v120H3z"/><path fill="#bdccdf" d="M123 4h114v120H123z"/><path fill="#e9b0b3" d="M243 4h114v120H243z"/><path fill="#e4c4d9" d="M363 4h114v120H363z"/>
+  <g stroke="#2c2440" stroke-width="4" stroke-linejoin="round">
+    <rect x="41" y="16" width="38" height="56" rx="7" fill="#617c9b"/><path fill="#ffe29f" stroke="none" d="M64 23 48 47h10l-3 12 17-21H61z"/>
+    <path fill="#84506c" d="M148 31h16l6-9h21l6 9h15v37h-64z"/><circle cx="181" cy="49" r="17" fill="#bb92a1"/><circle cx="181" cy="49" r="10" fill="#374164"/>
+    <path fill="#528282" d="M286 21h28l3 8 11 6 5 31-12 2-5-19v23h-32V49l-5 19-12-2 5-31 11-6z"/><path stroke="#fbe2bf" stroke-width="3" fill="none" d="M287 26l13 11 13-11m-13 11v33"/>
+    <path fill="#d87070" d="M379 69l28-46h26l28 46z"/><path fill="#ffcf8c" d="M379 69l28-46 27 46z"/><path fill="#302946" d="M398 69l9-21 11 21z"/>
+  </g>
+  <path class="flash" fill="#fff6d0" d="M49 63h5v3h-5zm8 0h5v3h-5zm8 0h5v3h-5zm111-19h6v6h-6zm27-33 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+  <g transform="translate(60 92)"><text>POWERBANK</text><text x="120">KAMERA</text><text x="240">JAKET</text><text x="360">TENDA</text></g>
+  <g transform="translate(60 113)"><text class="score">1kg · 25pt</text><text class="score" x="120">2kg · 55pt</text><text class="score" x="240">2kg · 45pt</text><text class="score" x="360">5kg · 80pt</text></g>
+</svg>

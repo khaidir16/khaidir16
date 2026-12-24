@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="410" viewBox="0 0 90 123">
+  <title>Makassar · Pantulan kota di air</title>
+  <style>@keyframes ripple{50%{opacity:.35}}.water{animation:ripple 4s infinite}</style>
+  <defs><linearGradient id="h" x2="0" y2="1"><stop stop-color="#354b85"/><stop offset=".55" stop-color="#fda591"/><stop offset="1" stop-color="#344a79"/></linearGradient></defs>
+  <rect width="90" height="123" fill="#f3dcc3"/><path fill="url(#h)" d="M5 5h80v89H5z"/>
+  <circle cx="55" cy="44" r="16" fill="#ffdfa3"/>
+  <path fill="#222744" d="M5 65V35h8v16h5V30h4v-6h2v6h5v29h11v-6h9v4h14V45h7v-8h7v16h8v12z"/>
+  <path stroke="#ffdfa0" stroke-width="2" d="M21 36h5m-5 6h5m42 8h3"/>
+  <path class="water" stroke="#fbc2a7" stroke-width="2" d="M10 70h16m12 0h35m-56 7h23m8-3h17m-23 7h11m-38 6h14m30 0h21"/>
+  <text x="45" y="113" font-family="monospace" font-weight="bold" font-size="15" text-anchor="middle" fill="#382a42">MAKASSAR</text>
+</svg>

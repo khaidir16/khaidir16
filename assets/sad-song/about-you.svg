@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="438" viewBox="0 0 480 146">
+  <title>About You — The 1975</title>
+  <style>
+    text{fill:#eef6ff;font:11px monospace;letter-spacing:1px}
+    @keyframes fade{50%{opacity:.35}}@keyframes revolve{to{transform:rotate(360deg)}}
+    .light{animation:fade 4.8s infinite}
+    @media(prefers-reduced-motion:no-preference){.spin{animation:revolve 12s linear infinite}}
+  </style>
+  <defs>
+    <linearGradient id="blue" x2="1" y2=".55"><stop stop-color="#121b35"/><stop offset=".6" stop-color="#304b75"/><stop offset="1" stop-color="#657da4"/></linearGradient>
+    <linearGradient id="glass" x2=".5" y2="1"><stop stop-color="#acb6cb"/><stop offset=".46" stop-color="#465674"/><stop offset="1" stop-color="#0e1629"/></linearGradient>
+    <pattern id="holes" width="14" height="7" patternUnits="userSpaceOnUse"><rect x="3" width="8" height="5" fill="#7487a5"/></pattern>
+  </defs>
+  <path fill="url(#blue)" d="M0 0h480v146H0z"/>
+  <g transform="translate(80 72) rotate(7)">
+    <circle r="66" fill="#0d1529"/><circle r="60" stroke="#677e9f" fill="none"/>
+    <g class="spin"><path stroke="#8796b6" fill="none" stroke-width="3" d="M-51 13a53 53 0 0 1 24-58M50-15a53 53 0 0 1-19 57"/></g>
+    <path fill="#0a1125" d="M-54-51H54V51H-54z"/><path fill="url(#holes)" d="M-54-49H54v7H-54zm0 91H54v7H-54z"/>
+    <path fill="url(#glass)" d="M-50-39H50V39H-50z"/>
+    <circle class="light" cx="-22" cy="-13" r="15" fill="#eae5d9"/>
+    <path fill="#172137" d="M-50 21l25-13 17 4 28-21L50 9v29H-50z"/>
+    <path fill="#0b1429" d="M-50 25h100v14H-50zm30-22h47v10h-47zm-2 12h51v3h-51zm4 1h3v12h-3zm39 0h3v12h-3z"/>
+    <path stroke="#ffd5b1" stroke-width="2" d="M-22 15h51"/><path fill="#e58684" d="M10 1h10l-3 16 6 8-4 3-8-10z"/>
+  </g>
+  <text x="160" y="35">02 / THE 1975</text>
+  <text x="158" y="76" style="font:italic 36px Georgia,serif;letter-spacing:0">About You</text>
+  <path d="M160 96h239" stroke="#c6d5fa"/><path d="M160 96h325" stroke="#f9f5df" stroke-width="3" transform="translate(64 0) scale(.6 1)"/><circle class="light" cx="355" cy="96" r="5" fill="#fff2c9"/>
+  <text x="160" y="121">05:26</text><circle cx="441" cy="97" r="19" fill="#eff6ff"/><path fill="#304b75" d="M436 89v16l13-8z"/>
+</svg>

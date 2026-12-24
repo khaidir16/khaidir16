@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="510" viewBox="0 0 480 170">
+  <title>Hujan reda · Semua repositori Khaidir</title>
+  <style>@keyframes light{50%{opacity:.34}}@keyframes fly{to{transform:translate(220px,-20px)}}.water{animation:light 4s infinite}@media(prefers-reduced-motion:no-preference){.birds{animation:fly 21s linear infinite alternate}}</style>
+  <defs>
+    <linearGradient id="day" x2="0" y2="1"><stop stop-color="#71608f"/><stop offset=".39" stop-color="#ef9299"/><stop offset=".59" stop-color="#ffd899"/><stop offset=".6" stop-color="#b77389"/><stop offset="1" stop-color="#303e66"/></linearGradient>
+    <pattern id="end" width="17" height="12" patternUnits="userSpaceOnUse"><rect x="4" y="3" width="9" height="5" fill="#725568"/></pattern>
+  </defs>
+  <rect width="480" height="170" fill="url(#day)"/>
+  <circle cx="354" cy="79" r="46" fill="#fff1bd"/><path fill="#ef9f92" d="M313 62h105l-34 3H308zm-37 14h69l12 3h-95zm15 25h117v26H291z"/>
+  <path class="birds" stroke="#332b4b" stroke-width="2" fill="none" d="M42 50q6-2 10 4 3-7 11-7m13-14q4-1 7 4 4-6 9-5m10 16q4-2 7 4 3-6 10-6"/>
+  <path fill="#514268" d="M0 79l85-19 50 17 43-21 83 25 31-3 55 23H0zm391 21 53-34 36 5v30z"/>
+  <path fill="#ffdd9c" class="water" d="M286 106h109v2H286zm24 7h57v3h-57zm-8 9h81v2h-81zm21 6h40v3h-40zm-37 10h91v2h-91z"/>
+  <path fill="#191d36" d="M0 88h91l63 22h72l30 42h224v18H0zm396 65v-26l-3-6V98l11 9h14l10-9v23l-4 6v26z"/>
+  <path stroke="#e95970" stroke-width="5" fill="none" d="M394 124h32m-26 0q-9 16-24 8"/>
+  <text x="23" y="134" fill="#ffecd1" font-family="Georgia,serif" font-size="20" font-style="italic">Semua repositori</text><path fill="none" stroke="#f6cdac" stroke-width="2" d="M185 128h24l-7-7m7 7-7 7"/>
+  <path fill="url(#end)" d="M0 156h480v14H0z"/>
+</svg>

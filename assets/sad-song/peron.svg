@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1680" height="840" viewBox="0 0 840 420" role="img">
+  <title>RIXX — Peron terakhir. Kucing bersyal merah menunggu kereta di tengah hujan.</title>
+  <defs>
+    <linearGradient id="sky" x2=".2" y2="1"><stop stop-color="#0b1535"/><stop offset=".38" stop-color="#394981"/><stop offset=".66" stop-color="#a17bac"/><stop offset=".84" stop-color="#ff9d99"/><stop offset="1" stop-color="#ffce94"/></linearGradient>
+    <linearGradient id="wet" x2="0" y2="1"><stop stop-color="#ae7087"/><stop offset=".32" stop-color="#39456b"/><stop offset="1" stop-color="#0a152f"/></linearGradient>
+    <linearGradient id="shade"><stop stop-color="#080e26" stop-opacity=".86"/><stop offset="1" stop-color="#170e32" stop-opacity="0"/></linearGradient>
+    <radialGradient id="amber"><stop stop-color="#fff6bc"/><stop offset=".25" stop-color="#ffb47f" stop-opacity=".7"/><stop offset="1" stop-color="#f88786" stop-opacity="0"/></radialGradient>
+    <pattern id="rain" width="83" height="86" patternUnits="userSpaceOnUse"><path d="M5 6 2 18M29 32l-5 21m17 8-4 16m31-65-2 9m8 33-5 22M51 8l-5 21" stroke="#d8edff" stroke-width="1.1"/></pattern>
+    <pattern id="windows" width="32" height="25" patternUnits="userSpaceOnUse"><path fill="#ffcc93" d="M2 5h5v3H2zm14 9h7v4h-7z"/><path fill="#98d5ee" d="M20 5h5v3h-5zM4 14h5v4H4z"/></pattern>
+    <pattern id="sleeper" width="136" height="86" patternUnits="userSpaceOnUse"><path fill="#182340" d="M0 0h134v84H0z"/><path fill="#ffcc94" d="M9 16h25v33H9zm32 0h25v33H41zm32 0h25v33H73zm35 0h17v56h-17z"/><path fill="#f88784" d="M0 56h104v7H0z"/><path fill="#7f5668" d="M10 41h4v-9h10v9h3v8H10zm41 8v-7h4v-4h5v11z"/></pattern>
+    <pattern id="film" width="28" height="16" patternUnits="userSpaceOnUse"><rect x="6" y="4" width="15" height="8" rx="2" fill="#4d475f"/></pattern>
+    <g id="lamp"><path stroke="#121b35" stroke-width="5" fill="none" d="M0 0v-160q0-16-18-16h-17v9"/><path fill="#0e172c" d="M-58-156l15-13h16l15 13z"/><circle class="lit" cx="-35" cy="-151" r="74" fill="url(#amber)"/><path stroke="#fff6cb" stroke-width="5" d="M-51-156h32"/></g>
+    <path id="city" d="M0 295v-73h90v-29h22v33h70v-15h31v29h33v-41h19v-20h7v20h11v29h38v-64h7v-8h10v8h13v92h28v-27h22v-13h39v21h20v-18h18v-30h31v37h30v-25h32v33h34v-12h44v-17h25v-32h16v-9h12v9h21v36h62v-13h45v99z"/>
+  </defs>
+  <style>
+    text{fill:#fff2db;font-family:Georgia,serif}.mono{font:600 14px Consolas,monospace;letter-spacing:3px}
+    @keyframes fade{50%{opacity:.54}}@keyframes shower{to{transform:translate(-20px,86px)}}@keyframes train{to{transform:translateX(-408px)}}@keyframes tail{50%{transform:rotate(6deg)}}
+    .lit{animation:fade 4.5s ease-in-out infinite}.rain{opacity:.26}.late{animation-delay:-2s}
+    @media(prefers-reduced-motion:no-preference){.rain{animation:shower 1.25s linear infinite}.train{animation:train 11s linear infinite}.tail{transform-origin:588px 307px;animation:tail 3s ease-in-out infinite}}
+    @media(prefers-reduced-motion:reduce){.train{animation:fade 7s infinite}}
+  </style>
+  <path fill="url(#sky)" d="M0 0h840v325H0z"/>
+  <circle cx="585" cy="161" r="132" fill="url(#amber)"/><circle cx="585" cy="161" r="59" fill="#ffe3c4"/>
+  <path fill="#925f95" opacity=".62" d="M387 131h173l33 7H370zm133 41h160l-47 5H489zm67-54h195l43 7H614zM380 195h237l61 8H342z"/>
+  <path fill="#765980" d="M0 247Q125 147 253 232T499 229T713 203L840 150V280H0z"/>
+  <use xlink:href="#city" fill="#384168"/><use xlink:href="#city" fill="url(#windows)" class="lit"/>
+  <g fill="none" stroke="#15213b"><path d="M0 29Q290 186 706 76T1118 88M0 52Q360 233 783 80" stroke-width="2"/><path d="M711 281V67m-46 15h98M677 76v-8m64 8v-8" stroke-width="6"/></g>
+  <g transform="translate(0 221)"><path class="train" fill="url(#sleeper)" d="M0 0h1248v86H0z"/></g>
+  <path fill="url(#wet)" d="M0 305h840v115H0z"/>
+  <path fill="#ffcc9b" d="M0 310h840v3H0zM0 319h840v2H0z"/>
+  <path fill="#ffb695" opacity=".5" d="M495 324h106l-40 4h-82zm164 3h65l81 64h-99zm-306-2h62l-90 54h-96z"/>
+  <path fill="#98b1e4" class="lit late" d="M485 351h54v3h-54zm217 12h102v2H702zm-181 29h31v2h-31zm-138-41h83v2h-83zm219 33h78v3h-78zm30-41h183v2H632z"/>
+  <use xlink:href="#lamp" transform="translate(464 307) scale(.67)"/><use xlink:href="#lamp" transform="translate(779 338) scale(1.36)"/>
+  <path fill="#101831" d="M455 279h242v34H455zm-8 42h260v11H447zm15 9h10v35h-10zm220 0h10v35h-10z"/>
+  <path stroke="#9c6b67" stroke-width="3" d="M455 288h242m-242 12h242m-249 21h260"/>
+  <g fill="#0c1328">
+    <path class="tail" d="M588 304q68 4 50 40c-7 14-33 4-22-2s17-21-30-23z"/>
+    <path d="M542 320q-8-27 10-48l-9-11-2-33 16 13q12-5 24 0l14-13v32l-9 13q18 18 12 47z"/>
+    <path stroke="#ffbf91" fill="none" stroke-width="2.4" d="M543 260l-2-32 16 13q12-5 24 0l14-13"/>
+    <path fill="#f05268" d="M545 268q20 7 44 0v10q-20 8-44 0zM550 276q-17 26-42 13l5 14q32 7 45-24z"/>
+    <path stroke="#e8a475" stroke-width="2" d="M654 321v-25h16v25zM657 296v-7h10v7"/>
+  </g>
+  <path class="rain" fill="url(#rain)" d="M0-86h900v510H0z"/>
+  <path fill="url(#shade)" d="M0 0h525v420H0z"/>
+  <path fill="#0a1026" d="M0 0h840v16H0zM0 400h840v20H0zM0 11h450L180 57H0z"/>
+  <path fill="url(#film)" d="M0 0h840v16H0zM0 400h840v16H0z"/>
+  <text x="45" y="109" class="mono">KHAIDIR  /  SAD SONG</text>
+  <text x="37" y="224" font-size="123" letter-spacing="-6">RIXX</text>
+  <text x="47" y="265" font-style="italic" font-size="26">Peron terakhir.</text>
+  <path d="M48 299h230" stroke="#bb9299"/><circle class="lit" cx="51" cy="327" r="5" fill="#ff777d"/>
+  <text class="mono" x="70" y="332">23:47  /  SIDE A</text>
+</svg>

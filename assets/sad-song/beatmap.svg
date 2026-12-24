@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="660" viewBox="0 0 820 330">
+  <title>RIXX · 136 kontribusi dalam 27 hari aktif, 21 Desember 2025 sampai 24 Desember 2026</title>
+  <desc>Bintang menunjukkan hari aktif. Mosaik senja, ombak dan bulan adalah hiasan.</desc>
+  <style>
+    text{font:bold 17px Consolas,monospace;fill:#f6e6de}.num{font:italic 48px Georgia,serif;fill:#ffdeb0}
+    .l1{color:#a5daff}.l2{color:#d5b7ff}.l3{color:#ffb49d}.l4{color:#ffe377}
+    @keyframes glimmer{50%{opacity:.32}}@keyframes pass{to{transform:translateX(905px)}}
+    .glints{animation:glimmer 5s infinite}@media(prefers-reduced-motion:no-preference){.light{animation:pass 12s linear infinite}}
+  </style>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#222c51"/><stop offset=".6" stop-color="#191d38"/><stop offset="1" stop-color="#64354f"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#687ac0"/><stop offset=".33" stop-color="#d093ad"/><stop offset=".57" stop-color="#ffc389"/><stop offset=".6" stop-color="#ba657e"/><stop offset="1" stop-color="#6472ad"/></linearGradient>
+    <pattern id="tile" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="12" height="12" rx="2" fill="white"/></pattern>
+    <mask id="grid" maskUnits="userSpaceOnUse" x="0" y="0" width="742" height="98"><path d="M0 0h742v70h-14v28H0z" fill="url(#tile)"/></mask>
+    <g id="pad"><rect width="12" height="12" rx="2" fill="#0b0d27" stroke="#ffecce"/><path fill="currentColor" d="M6 0l1.5 4 4.5.3-3.5 3 .9 4.2L6 9l-3.4 2.5.9-4.2L0 4.3 4.5 4z"/></g>
+  </defs>
+  <rect width="820" height="330" fill="url(#night)"/>
+  <text x="30" y="35" style="letter-spacing:3px">RIXX / SAD SONG</text><text x="790" y="35" text-anchor="end">21 DES 2025 — 24 DES 2026</text>
+  <text x="30" y="89" class="num">136</text><text x="123" y="86">KONTRIBUSI</text>
+  <text x="288" y="89" class="num">27</text><text x="355" y="86">HARI AKTIF</text>
+  <path class="glints" fill="none" stroke="#ffc6a4" stroke-width="3" d="M510 71h35l6-10 8 24 6-14h18l8-24 9 46 8-22h51l7-12 8 23 7-11h26l7-19 9 40 8-21h57"/>
+  <rect y="108" width="820" height="163" fill="#12182e"/>
+  <g transform="translate(54 148)">
+    <g transform="translate(0 -13)"><text x="14">Jan</text><text x="84">Feb</text><text x="140">Mar</text><text x="196">Apr</text><text x="252">Mei</text><text x="322">Jun</text><text x="378">Jul</text><text x="434">Agu</text><text x="504">Sep</text><text x="560">Okt</text><text x="630">Nov</text><text x="686">Des</text></g>
+    <g text-anchor="end"><text x="-9" y="25">Sen</text><text x="-9" y="53">Rab</text><text x="-9" y="81">Jum</text></g>
+    <g mask="url(#grid)">
+      <rect width="742" height="98" fill="url(#sea)"/>
+      <path fill="#ffe5ad" d="M555 56a39 39 0 1 1 76 0z"/>
+      <path fill="#424c85" d="M0 26l63 12 49-19 55 37 61-20 65 18 42-16 65 18H0zM630 56l54-34 58 17v17z"/>
+      <path fill="#30385f" d="M0 10l59 30 40-10 80 54L0 92zM286 59l75-29 39 10 43-29 77 45-85 3z"/>
+      <path class="glints" fill="#ffdfbf" d="M91 8h14v14H91zm82 16h84v4h-84zm174-9h28v10h-28zM42 70h108v11H42zm515-10h72v8h-72zm14 14h44v8h-44zm-29 13h60v9h-60zM247 62h97v6h-97zm123 16h61v4h-61z"/>
+      <path class="light" fill="#fff" opacity=".27" d="M-88 0h54l-33 98h-54z"/>
+    </g>
+    <g class="l1">
+      <use href="#pad" x="14" y="70"/><use href="#pad" x="70" y="56"/><use href="#pad" x="70" y="70"/>
+      <use href="#pad" x="266" y="84"/><use href="#pad" x="350" y="84"/><use href="#pad" x="420" y="84"/>
+      <use href="#pad" x="434" y="0"/><use href="#pad" x="434" y="56"/>
+      <use href="#pad" x="448" y="14"/><use href="#pad" x="448" y="28"/><use href="#pad" x="462" y="14"/>
+      <use href="#pad" x="476" y="56"/><use href="#pad" x="476" y="70"/><use href="#pad" x="490" y="0"/>
+      <use href="#pad" x="686" y="42"/><use href="#pad" x="700" y="14"/><use href="#pad" x="700" y="56"/><use href="#pad" x="700" y="70"/><use href="#pad" x="728" y="42"/>
+    </g>
+    <g class="l2"><use href="#pad" x="420" y="70"/><use href="#pad" x="434" y="70"/><use href="#pad" x="686" y="56"/><use href="#pad" x="714" y="42"/></g>
+    <g class="l3"><use href="#pad" x="462" y="28"/><use href="#pad" x="714" y="70"/></g>
+    <g class="l4"><use href="#pad" x="714" y="56"/><use href="#pad" x="728" y="56"/></g>
+  </g>
+  <text x="29" y="308">BINTANG = HARI AKTIF</text><text x="283" y="308">LATAR = HIASAN</text>
+  <text x="505" y="308">SEPI</text><g transform="translate(562 292) scale(1.6)"><use class="l1" href="#pad"/><use class="l2" href="#pad" x="19"/><use class="l3" href="#pad" x="38"/><use class="l4" href="#pad" x="57"/></g><text x="703" y="308">RAMAI</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="492" viewBox="0 0 480 164">
+  <title>Jalan pulang · GreenCart, EduTech, Klinik, PrintPro</title>
+  <style>text{font:bold 13px monospace;fill:#fff2cf;text-anchor:middle}@keyframes glow{50%{opacity:.56}}@keyframes shower{to{transform:translateY(52px)}}.lit{animation:glow 5s ease-in-out infinite}.late{animation-delay:-2.5s}@media(prefers-reduced-motion:no-preference){.rain{animation:shower 1.5s linear infinite}}</style>
+  <defs>
+    <linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#283358"/><stop offset=".65" stop-color="#f18a92"/><stop offset="1" stop-color="#e9b588"/></linearGradient>
+    <pattern id="rain" width="49" height="52" patternUnits="userSpaceOnUse"><path stroke="#f3dcf2" opacity=".27" d="M7 18v24m18-21v8M39 5v15"/></pattern>
+    <g id="store">
+      <path fill="currentColor" d="M0 123V47l53-31 53 31v76z"/>
+      <path fill="#1e203c" d="M-3 48 53 12l56 36v6L53 22-3 54zm8 5h96v22H5zm4 29h88v41H9z"/>
+      <path fill="#ffc48d" d="M13 86h22v29H13zm25 0h22v29H38zm27 0h28v37H65z"/>
+      <path fill="#ffefb3" class="lit" d="M13 86h22v9H13zm25 0h22v9H38zm27 0h28v18H65z"/>
+      <circle cx="53" cy="40" r="8" fill="#2c2543"/><path stroke="#ffe7bb" d="M47 40h12m-6-6v12"/>
+      <path stroke="#775575" stroke-width="2" d="M79 86v37m-7-12v5"/>
+    </g>
+  </defs>
+  <rect width="480" height="164" fill="url(#dawn)"/>
+  <path fill="#393a60" d="M0 119V24h26v16h50V30h35V8h18v50h23V19h26v68h49V31h43v17h75V22h20V5h15v47h30V22h42v12h28v85z"/>
+  <use href="#store" x="13" color="#548e88"/><use href="#store" x="129" color="#6783af"/><use href="#store" x="245" color="#cb6774"/><use href="#store" x="361" color="#d08c69"/>
+  <text x="66" y="69">GREENCART</text><text x="182" y="69">EDUTECH</text><text x="298" y="69">KLINIK</text><text x="414" y="69">PRINTPRO</text>
+  <path fill="#192439" d="M0 123h480v41H0z"/><path class="lit late" fill="#d49386" d="M25 128h79l-8 5H16zm130 0h60l26 8h-69zm112 0h69l27 11h-63zm103 0h72l24 7h-66z"/>
+  <path stroke="#968098" stroke-dasharray="30 16" stroke-width="2" d="M0 149h480"/><path class="rain" fill="url(#rain)" d="M0-52h480v216H0z"/>
+</svg>

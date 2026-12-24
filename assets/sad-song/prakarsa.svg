@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="410" viewBox="0 0 90 123">
+  <title>Prakarsa · Bunga kering di antara halaman</title>
+  <style>@keyframes petals{50%{opacity:.5}}.bud{animation:petals 4s infinite}</style>
+  <rect width="90" height="123" fill="#f5dcbf"/><path fill="#b55f68" d="M5 5h80v89H5z"/>
+  <path fill="#8a3e59" d="M5 90 85 9v85H5z"/>
+  <path fill="#342345" d="M12 46h66v34H12z"/><path fill="#ffedc7" d="M15 40q17-4 29 5v32q-8-8-29-5zm60 0q-17-4-29 5v32q8-8 29-5z"/>
+  <path stroke="#c3887a" d="M19 49h16m-16 6h19m-19 6h14m23 1h14m-12-7h11"/>
+  <path stroke="#495751" stroke-width="2" fill="none" d="M46 74q13-25 7-42"/><path fill="#5b9284" d="M54 55q-17-4-14-18 13 4 14 18m1-10q1-11 13-12-3 11-13 12"/>
+  <g class="bud" fill="#ffc39f"><circle cx="45" cy="27" r="7"/><circle cx="54" cy="20" r="7"/><circle cx="61" cy="28" r="7"/><circle cx="52" cy="34" r="7"/></g><circle cx="53" cy="27" r="5" fill="#ffcf57"/>
+  <text x="45" y="113" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#382a42">PRAKARSA</text>
+</svg>

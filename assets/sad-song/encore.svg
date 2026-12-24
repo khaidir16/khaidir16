@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="540" viewBox="0 0 480 180">
+  <title>Dua tiket · Satu foto yang terselip dalam surat</title>
+  <style>@keyframes glow{50%{opacity:.38}}@keyframes float{50%{transform:translateY(-4px)}}.lit{animation:glow 5s infinite}@media(prefers-reduced-motion:no-preference){.picture{animation:float 6s ease-in-out infinite}}</style>
+  <defs><linearGradient id="desk" x2="1" y2=".4"><stop stop-color="#372748"/><stop offset="1" stop-color="#ae6066"/></linearGradient></defs>
+  <rect width="480" height="180" fill="url(#desk)"/>
+  <g transform="rotate(-7 173 100)">
+    <path fill="#edbd97" d="M54 63l92-54 92 54v94H54z"/><path fill="#bc7a76" d="M54 63h184l-92 64z"/>
+    <path fill="#ffead0" d="M70 37h153v87H70z"/><path stroke="#b67d71" stroke-width="2" d="M88 57h91m-91 11h112M88 80h61"/>
+    <path fill="#ebbc99" d="M54 63l92 58 92-58v94H54z"/><path fill="#ffcfad" d="M54 157l92-57 92 57z"/>
+    <circle cx="147" cy="112" r="15" fill="#af3656"/><path fill="#ffddbb" d="M137 108q2-8 10-2 9-6 10 2 0 6-10 13-10-7-10-13"/>
+  </g>
+  <g class="picture"><g transform="rotate(9 319 87)">
+    <rect x="250" y="16" width="139" height="145" fill="#ffefd9"/><rect x="257" y="23" width="125" height="109" fill="#3d5076"/>
+    <circle class="lit" cx="336" cy="64" r="25" fill="#ffe3af"/><path fill="#bc849b" d="M257 85l45-32 41 30 39-23v72H257z"/>
+    <path fill="#1e213d" d="M257 119h125v13H257zm34 0v-17l-3-5V81l8 6h10l8-6v16l-3 5v17zm35 0V99l-4-6V74l9 8h11l9-8v19l-4 6v20z"/>
+    <path stroke="#ff8084" stroke-width="4" d="M289 101h23m12-4h24"/>
+    <text x="319" y="152" font-family="Georgia,serif" font-style="italic" text-anchor="middle" font-size="14" fill="#58344a">Sebelum hujan.</text>
+  </g></g>
+  <path class="lit" fill="#fff0b1" d="M432 43l3 9 9 3-9 3-3 9-3-9-9-3 9-3zm-21 60 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+</svg>

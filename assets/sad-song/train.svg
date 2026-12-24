@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="528" viewBox="0 0 480 176">
+  <title>Kereta malam · Serasi, Jelajah, Nurani, Ragam</title>
+  <style>
+    text{font:bold 13px Consolas,monospace;fill:#29243d;text-anchor:middle;letter-spacing:1px}
+    @keyframes pass{to{transform:translateX(-160px)}}@keyframes reflection{50%{opacity:.38}}@keyframes rail{to{transform:translateX(-24px)}}
+    .lights{animation:reflection 4s infinite}@media(prefers-reduced-motion:no-preference){.trees{animation:pass 16s linear infinite}.rails{animation:rail .7s linear infinite}}
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#142442"/><stop offset=".4" stop-color="#656695"/><stop offset=".68" stop-color="#f99592"/><stop offset="1" stop-color="#ffca9b"/></linearGradient>
+    <pattern id="pines" width="160" height="140" patternUnits="userSpaceOnUse"><path fill="#25294b" d="M0 112 13 68l12 31L39 53l16 56 18-23 13 11 20-59 21 68 15-31 18 42v23H0z"/></pattern>
+    <pattern id="rail" width="24" height="16" patternUnits="userSpaceOnUse"><path fill="#b9a2af" d="M0 1h14v3H0zm8 9h13v1H8z"/></pattern>
+    <g id="coach"><rect width="107" height="51" rx="5" fill="#181e39"/><path fill="currentColor" d="M3 5h101v40H3z"/><path fill="#2b2947" d="M3 8h101v20H3z"/><path fill="#ffc28c" d="M7 11h17v14H7zm20 0h17v14H27zm20 0h17v14H47zm20 0h17v14H67zm21 0h12v14H88z"/><path fill="#fff1c2" class="lights" d="M7 11h17v8H7zm40 0h17v8H47zm41 0h12v7H88z"/><path fill="#1e1a31" d="M13 49h13v6H13zm67 0h13v6H80z"/></g>
+  </defs>
+  <rect width="480" height="176" fill="url(#sky)"/>
+  <circle cx="342" cy="55" r="34" fill="#ffe2ba"/><path stroke="#ffddec" opacity=".7" d="M25 28h44m-6-4h54m161 31h74m-12 5h90"/>
+  <path fill="#47456c" d="M0 91 70 38 118 73 160 51 233 83 293 62 340 79 423 32 480 68v60H0z"/>
+  <path class="trees" fill="url(#pines)" d="M0 0h640v131H0z"/>
+  <path stroke="#161d39" fill="none" d="M0 23Q185 88 452 27l28 2M0 31Q210 105 480 31"/><path stroke="#111933" stroke-width="4" d="M452 30v102m-22-99h43"/>
+  <path fill="#121b35" d="M0 133h480v43H0z"/>
+  <g transform="translate(10 81)"><use href="#coach" color="#a6d1d6"/><use href="#coach" x="109" color="#ffcb98"/><use href="#coach" x="218" color="#ed98a5"/><use href="#coach" x="327" color="#b6b9f0"/>
+    <path fill="#161f37" d="M431 4l20 17 10 29h-30z"/><path fill="#ffd9b0" d="M435 14l12 9 5 9h-17z"/>
+    <text x="53" y="41">SERASI</text><text x="162" y="41">JELAJAH</text><text x="271" y="41">NURANI</text><text x="380" y="41">RAGAM</text>
+  </g>
+  <path class="rails" fill="url(#rail)" d="M0 139h504v19H0z"/><path stroke="#e19a9c" d="M0 136h480"/>
+  <g fill="#151a37"><path d="M92 106v-8h2v2h5v-2h2v8zM73 106v-5h3v-5h6v5h2v5z"/></g>
+</svg>

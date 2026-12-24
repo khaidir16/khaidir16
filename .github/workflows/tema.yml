@@ -1,0 +1,52 @@
+name: Ganti tema RIXX
+run-name: 'Tema profil: ${{ inputs.tema }}'
+
+on:
+  workflow_dispatch:
+    inputs:
+      tema:
+        description: Tema yang tampil di profil
+        required: true
+        type: choice
+        options:
+          - Sad Song
+          - Breakbeat
+
+permissions:
+  contents: write
+
+concurrency: rixx-profile-theme
+
+jobs:
+  switch:
+    if: github.ref == 'refs/heads/main' && github.repository == 'khaidir16/khaidir16'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Tukar profil aktif dengan tema cadangan
+        env:
+          THEME: ${{ inputs.tema }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$THEME" in
+            'Sad Song')  target='assets/sad-song/peron.svg'; other='assets/riXX-radio.svg' ;;
+            'Breakbeat') target='assets/riXX-radio.svg'; other='assets/sad-song/peron.svg' ;;
+            *) exit 1 ;;
+          esac
+          if grep -Fq "src=\"$target\"" README.md; then
+            echo "$THEME sudah aktif."
+            exit 0
+          fi
+          test -f "$target" && test -f "$other" || exit 1
+          grep -Fq "src=\"$other\"" README.md
+          grep -Fq "src=\"$target\"" ALTERNATE.md
+          git diff --exit-code HEAD -- README.md ALTERNATE.md
+          git mv README.md .previous-theme.md
+          git mv ALTERNATE.md README.md
+          git mv .previous-theme.md ALTERNATE.md
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Tema RIXX: $THEME" -- README.md ALTERNATE.md
+          git push origin HEAD:refs/heads/main
