@@ -1,27 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1640" height="660" viewBox="0 0 820 330" role="img">
   <title>RIXX · 136 kontribusi dalam 27 hari aktif, 21 Desember 2025 sampai 24 Desember 2026</title>
+  <desc>Bintang menandai hari aktif. Mosaik pelangi dan gambar kucing adalah hiasan.</desc>
   <style>
     text{font:bold 16px Consolas,monospace;fill:#bfd7ed}
     .number{font-size:48px;fill:#fff2cb}.label{fill:#6ff6e1;letter-spacing:1.4px}
-    .l1{color:#639cff}.l2{color:#48edd8}.l3{color:#ffdb65}.l4{color:#ff607e}
+    .l1{color:#90bfff}.l2{color:#48ffda}.l3{color:#ffed65}.l4{color:#ff759c}
+    @keyframes sweep{to{transform:translateX(940px)}}
     @keyframes glow{50%{opacity:.36}}
     @keyframes play{0%,4%{transform:translateX(0)}96%,100%{transform:translateX(728px)}}
     @keyframes bars{50%{transform:scaleY(.55)}}
     .pulse{animation:glow 3s ease-in-out infinite}.delay{animation-delay:-1.5s}
-    @media(prefers-reduced-motion:no-preference){.cursor{animation:play 24s linear infinite}.wave{animation:bars 1.1s infinite}.echo{animation-delay:-.55s}}
-    @media(prefers-reduced-motion:reduce){.cursor{transform:translateX(728px)}.wave{animation:glow 3.5s infinite}}
+    @media(prefers-reduced-motion:no-preference){.cursor{animation:play 24s linear infinite}.wave{animation:bars 1.1s infinite}.echo{animation-delay:-.55s}.shine{animation:sweep 6s linear infinite}}
+    @media(prefers-reduced-motion:reduce){.cursor{transform:translateX(728px)}.wave{animation:glow 3.5s infinite}.shine{display:none}}
   </style>
   <defs>
-    <linearGradient id="night" x2="1" y2=".4"><stop stop-color="#172d50"/><stop offset=".6" stop-color="#0a1228"/><stop offset="1" stop-color="#24203a"/></linearGradient>
-    <pattern id="off" width="14" height="14" patternUnits="userSpaceOnUse">
-      <rect y="2" width="11" height="11" rx="2" fill="#080f20"/>
-      <rect width="11" height="11" rx="2" fill="#273957"/><path stroke="#364d6a" d="M2 1h7"/>
+    <linearGradient id="night" x2="1" y2=".4"><stop stop-color="#35207c"/><stop offset=".6" stop-color="#100e34"/><stop offset="1" stop-color="#591557"/></linearGradient>
+    <linearGradient id="prism" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="732" y2="70">
+      <stop stop-color="#ff428a"/><stop offset=".14" stop-color="#ff8733"/><stop offset=".26" stop-color="#ffe93d"/>
+      <stop offset=".38" stop-color="#8dfc3f"/><stop offset=".51" stop-color="#13ffc6"/><stop offset=".63" stop-color="#30caff"/>
+      <stop offset=".76" stop-color="#9975ff"/><stop offset=".88" stop-color="#ff69f3"/><stop offset="1" stop-color="#ff435f"/>
+    </linearGradient>
+    <pattern id="tiles" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" rx="2" fill="white"/>
     </pattern>
-    <g id="pad"><rect y="2" width="11" height="11" rx="2" fill="currentColor" opacity=".36"/><rect width="11" height="10" rx="2" fill="currentColor"/><path d="M2 1.5h7" stroke="white" opacity=".7"/></g>
-    <g id="peak"><rect x="-4" y="-4" width="19" height="19" rx="4" fill="none" stroke="#ff6282" stroke-width="2"/></g>
+    <mask id="grid" maskUnits="userSpaceOnUse" x="0" y="0" width="742" height="98"><path d="M0 0h742v70h-14v28H0z" fill="url(#tiles)"/></mask>
+    <path id="cross" d="M0 0h1v1H0zM4 0h1v1H4zM1 1h1v1H1zM3 1h1v1H3zM2 2h1v1H2zM1 3h1v1H1zM3 3h1v1H3zM0 4h1v1H0zM4 4h1v1H4z"/>
+    <g id="pad"><rect x="-.5" y="-.5" width="13" height="13" rx="2" fill="#070723" stroke="#f5fcff" stroke-width=".8"/><path fill="currentColor" d="M6 .5l1.5 3.6 4 .3-3.1 2.7 1 4L6 9l-3.4 2.1 1-4L.5 4.4l4-.3z"/></g>
+    <g id="peak"><rect x="-1" y="-1" width="14" height="14" rx="2" fill="none" stroke="#fff" stroke-width="1.5"/></g>
   </defs>
   <rect width="820" height="330" rx="14" fill="url(#night)"/>
-  <path fill="#0b152b" d="M0 108h820v164H0z"/>
+  <path fill="#110b31" d="M0 108h820v164H0z"/>
+  <path stroke="url(#prism)" stroke-width="3" d="M0 108h820M0 272h820"/>
   <text x="30" y="33" class="label">RIXX FM / BEAT MAP</text>
   <text x="30" y="88" class="number">136</text><text x="134" y="85">KONTRIBUSI</text>
   <text x="278" y="88" class="number">27</text><text x="348" y="85">HARI AKTIF</text>
@@ -35,8 +44,21 @@
   <g transform="translate(54 148)">
     <g transform="translate(0 -13)"><text x="14">Jan</text><text x="84">Feb</text><text x="140">Mar</text><text x="196">Apr</text><text x="252">Mei</text><text x="322">Jun</text><text x="378">Jul</text><text x="434">Agu</text><text x="504">Sep</text><text x="560">Okt</text><text x="630">Nov</text><text x="686">Des</text></g>
     <g text-anchor="end"><text x="-9" y="25">Sen</text><text x="-9" y="53">Rab</text><text x="-9" y="81">Jum</text></g>
-    <path d="M0 0h742v70h-14v28H0z" fill="url(#off)"/>
-    <!-- Sunday first, 14 units per day. Only the nonzero cells are overlaid. -->
+    <!-- Decorative pixel art, independent of the activity layer below. -->
+    <g mask="url(#grid)">
+      <rect width="742" height="98" fill="url(#prism)"/>
+      <g transform="scale(14)" fill="#281054">
+        <path fill="#fff7b9" class="pulse" d="M0 3h1v1H0zM1 2h1v3H1zM2 0h1v7H2zM3 1h1v5H3zM4 2h1v3H4zM5 3h1v1H5z"/>
+        <path fill-rule="evenodd" d="M7 1h4v1h1v2h-2v1h1v1h-1V5H9V4H8v2H7zM8 2v1h3V2zM11 5h1v1h-1z"/>
+        <path d="M13 1h5v1h-2v3h2v1h-5V5h2V2h-2z"/>
+        <use xlink:href="#cross" x="19" y="1"/><use xlink:href="#cross" x="25" y="1"/>
+        <path d="M38 1h1v1h1v1h5V2h1V1h1v5h-1v1h-7V6h-1z"/>
+        <path fill="#fffb92" d="M40 4h1v1h-1zm4 0h1v1h-1z"/><path fill="#ff80c2" d="M42 5h1v1h-1z"/>
+        <path class="pulse delay" fill="#fff4b4" d="M49 1h1v1h1v1h-1v1h-1V3h-1V2h1zM36 3h1v1h-1zM34 5h1v1h-1z"/>
+      </g>
+      <path class="shine" fill="#fff" opacity=".33" d="M-90 0h44l-42 98h-44zM-38 0h10l-42 98h-10z"/>
+    </g>
+    <!-- Sunday first, 14 units per day. Only stars represent recorded activity. -->
     <g class="l1">
       <use xlink:href="#pad" x="14" y="70"/><use xlink:href="#pad" x="70" y="56"/><use xlink:href="#pad" x="70" y="70"/>
       <use xlink:href="#pad" x="266" y="84"/><use xlink:href="#pad" x="350" y="84"/><use xlink:href="#pad" x="420" y="84"/>
@@ -49,10 +71,11 @@
     <g class="l3"><use xlink:href="#pad" x="462" y="28"/><use xlink:href="#pad" x="714" y="70"/></g>
     <g class="l4"><use xlink:href="#pad" x="714" y="56"/><use xlink:href="#pad" x="728" y="56"/></g>
     <use xlink:href="#peak" class="pulse" x="714" y="56"/><use xlink:href="#peak" class="pulse delay" x="728" y="56"/>
-    <path stroke="#425574" stroke-width="2" d="M0 111H740"/>
+    <path stroke="url(#prism)" stroke-width="2" d="M0 111H740"/>
     <g class="cursor"><path fill="#fff6ca" d="M-6 99h4v4h15v-4h4v18h-23z"/><path fill="#0a1532" d="M-2 107h4v6h-4zm11 0h4v6H9z"/></g>
   </g>
-  <text x="30" y="308">1 KOTAK = 1 HARI</text>
-  <g transform="translate(550 292) scale(1.5)"><rect width="11" height="11" rx="2" fill="#354867"/><use class="l1" xlink:href="#pad" x="18"/><use class="l2" xlink:href="#pad" x="36"/><use class="l3" xlink:href="#pad" x="54"/><use class="l4" xlink:href="#pad" x="72"/></g>
-  <text x="532" y="307" text-anchor="end">SEPI</text><text x="692" y="307">RAMAI</text>
+  <text x="30" y="309" style="font-size:20px;fill:#fff">BINTANG = HARI AKTIF</text>
+  <text x="306" y="309" style="font-size:19px;fill:#ffe688">LATAR = HIASAN</text>
+  <g transform="translate(585 291) scale(1.6)"><use class="l1" xlink:href="#pad"/><use class="l2" xlink:href="#pad" x="19"/><use class="l3" xlink:href="#pad" x="38"/><use class="l4" xlink:href="#pad" x="57"/></g>
+  <text x="570" y="307" text-anchor="end">SEPI</text><text x="715" y="307">RAMAI</text>
 </svg>

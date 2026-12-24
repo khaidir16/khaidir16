@@ -153,7 +153,7 @@
 
 <h2 align="center">🎛️ Ritme kontribusi</h2>
 
-<p align="center"><img src="assets/beatmap.svg" width="100%" alt="Kalender GitHub 21 Desember 2025 sampai 24 Desember 2026: 136 kontribusi, 27 hari aktif. Setiap kolom mewakili satu minggu. Biru, toska, kuning, dan koral menunjukkan tingkat aktivitas dari rendah ke tinggi." /></p>
+<p align="center"><img src="assets/beatmap.svg" width="100%" alt="Kalender GitHub 21 Desember 2025 sampai 24 Desember 2026: 136 kontribusi, 27 hari aktif. Bintang menandai hari aktif, dari biru, toska, kuning hingga koral sesuai tingkat aktivitas. Mosaik pelangi RIXX adalah hiasan." /></p>
 
 <p align="center"><img src="assets/december.svg" width="100%" alt="Kontribusi Desember 2026 per tanggal: 2 Des 2, 3 Des 4, 7 Des 1, 10 Des 1, 11 Des 1, 16 Des 6, 17 Des 12, 18 Des 7, 23 Des 3, 24 Des 56. Hari lainnya sebelum 24 Desember nol." /></p>
 
