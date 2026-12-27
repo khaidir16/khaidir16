@@ -14,8 +14,10 @@
   <img src="assets/sad-song/ticket.svg" width="100%" alt="Khaidir · Web, mobile, data. TypeScript, JavaScript, React, Node.js, PHP, Python, Dart, Flutter, HTML, Redis, Docker." />
 </p>
 
+<p align="center"><a href="https://khaidir16.github.io/" title="Portofolio Khaidir"><img src="assets/sad-song/portofolio.svg" width="100%" alt="Buka portofolio Khaidir di khaidir16.github.io: proyek, riset, dan jurnal informatika." /></a></p>
+
 <p align="center">
-  <a href="#rixx-music">Lagu</a> · <a href="#rixx-arcade">Arcade</a> · <a href="#rixx-apps">Aplikasi</a> · <a href="#rixx-beats">Kontribusi</a>
+  <a href="#rixx-music">Lagu</a> · <a href="#rixx-arcade">Arcade</a> · <a href="#rixx-apps">Aplikasi</a> · <a href="#rixx-beats">Kontribusi</a> · <a href="https://khaidir16.github.io/">Portofolio ↗</a>
 </p>
 
 <h2 align="center">Album proyek</h2>
