@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="480" height="190">
+  <title>Prakarsa · Pendidikan Pancasila SD</title>
+  <defs>
+    <radialGradient id="light" cx=".85" cy=".03" r="1">
+      <stop stop-color="#fff2b7"/><stop offset=".24" stop-color="#f4936a"/><stop offset=".66" stop-color="#6b364b"/><stop offset="1" stop-color="#271b39"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".25" y2="1">
+      <stop stop-color="white" stop-opacity=".43"/><stop offset=".42" stop-color="#ffe8ce" stop-opacity=".04"/><stop offset="1" stop-color="#ffaa6f" stop-opacity=".17"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".85" y2="1">
+      <stop stop-color="white"/><stop offset=".45" stop-color="#ffe0bc" stop-opacity=".15"/><stop offset="1" stop-color="#ffdabd"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="190" rx="28" fill="url(#light)"/>
+  <g fill="url(#glass)" stroke="url(#edge)" stroke-width="2">
+    <path d="M173 0Q308 133 433 0M184 0Q309 172 478 21M208 0Q361 202 480 53"/>
+  </g>
+  <rect x="10" y="10" width="460" height="170" rx="21" fill="#281531" fill-opacity=".46" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="32" y="28" width="64" height="64" rx="20" fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/>
+  <g fill="none" stroke="#ffe2be" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 49q-9-7-20-4v28q11-3 20 4 9-7 20-4V45q-11-3-20 4v28"/>
+    <path stroke="white" d="M417 63l21-21m-20 0h20v20"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="32" y="132" fill="white" font-size="34" font-weight="650">Prakarsa</text>
+    <text x="33" y="162" fill="#ffe0ca" font-size="22">Pendidikan Pancasila SD</text>
+  </g>
+</svg>

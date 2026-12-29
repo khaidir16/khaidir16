@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 184" width="1000" height="184">
+  <title>RIXX Arcade · 3 babak, 12 tantangan</title>
+  <defs>
+    <radialGradient id="glow" cx=".78" cy=".27" r=".8">
+      <stop stop-color="#f2bfff"/><stop offset=".24" stop-color="#8769fa"/><stop offset=".58" stop-color="#233578"/><stop offset="1" stop-color="#101934"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".28" y2="1">
+      <stop stop-color="#fff" stop-opacity=".76"/><stop offset=".34" stop-color="#fff" stop-opacity=".13"/><stop offset=".78" stop-color="#222673" stop-opacity=".45"/><stop offset="1" stop-color="#94faff" stop-opacity=".69"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".83" y2=".9">
+      <stop stop-color="white"/><stop offset=".29" stop-color="#b5fdff" stop-opacity=".28"/><stop offset=".6" stop-color="#fce4ff"/><stop offset=".82" stop-color="#c3d3ff" stop-opacity=".35"/><stop offset="1" stop-color="white"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="184" fill="url(#glow)" rx="32"/>
+  <path d="M399 184C574 155 595 9 805 58Q909 85 1000 32V89Q934 137 800 92C675 51 538 166 494 184" fill="url(#glass)"/>
+  <rect x="15" y="15" width="970" height="154" rx="23" fill="#0b1331" fill-opacity=".48" stroke="url(#edge)" stroke-width="2"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="white">
+    <text x="53" y="88" font-size="50" font-weight="700" letter-spacing="-1.6">RIXX Arcade</text>
+    <text x="55" y="130" font-size="25" fill="#d3e6ff">3 babak · 12 tantangan · 1 koin per jawaban benar</text>
+  </g>
+  <g transform="translate(807 89) rotate(-11)">
+    <path d="M-92-17Q-82-56-43-48Q0-38 43-48Q82-56 92-17L109 36C118 66 84 77 64 54L39 29H-39L-64 54C-84 77-118 66-109 36Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="4"/>
+    <path d="M-82-18Q-76-45-46-39M45-39Q77-45 82-18" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-71-5H-37M-54-22V12" fill="none" stroke="#cbffff" stroke-width="11" stroke-linecap="round"/>
+    <g stroke="#fff" stroke-width="2">
+      <circle cx="41" cy="3" r="10" fill="#8af4ff"/><circle cx="67" cy="-14" r="10" fill="#ffade3"/>
+    </g>
+  </g>
+</svg>

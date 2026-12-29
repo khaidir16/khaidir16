@@ -9,6 +9,7 @@ on:
         required: true
         type: choice
         options:
+          - Liquid Glass
           - Sad Song
           - Breakbeat
 
@@ -31,22 +32,23 @@ jobs:
         run: |
           set -euo pipefail
           case "$THEME" in
-            'Sad Song')  target='assets/sad-song/peron.svg'; other='assets/riXX-radio.svg' ;;
-            'Breakbeat') target='assets/riXX-radio.svg'; other='assets/sad-song/peron.svg' ;;
+            'Liquid Glass') target='assets/liquid-glass/hero.svg' ;;
+            'Sad Song')     target='assets/sad-song/peron.svg' ;;
+            'Breakbeat')    target='assets/riXX-radio.svg' ;;
             *) exit 1 ;;
           esac
-          if grep -Fq "src=\"$target\"" README.md; then
+          test -f "$target"
+          source_file=$(grep -Fl "src=\"$target\"" README.md ALTERNATE.md ALTERNATE-2.md)
+          if [[ "$source_file" == README.md ]]; then
             echo "$THEME sudah aktif."
             exit 0
           fi
-          test -f "$target" && test -f "$other" || exit 1
-          grep -Fq "src=\"$other\"" README.md
-          grep -Fq "src=\"$target\"" ALTERNATE.md
-          git diff --exit-code HEAD -- README.md ALTERNATE.md
+          test -f "$source_file"
+          git diff --exit-code HEAD -- README.md "$source_file"
           git mv README.md .previous-theme.md
-          git mv ALTERNATE.md README.md
-          git mv .previous-theme.md ALTERNATE.md
+          git mv "$source_file" README.md
+          git mv .previous-theme.md "$source_file"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Tema RIXX: $THEME" -- README.md ALTERNATE.md
+          git commit -m "Tema RIXX: $THEME" -- README.md "$source_file"
           git push origin HEAD:refs/heads/main

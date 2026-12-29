@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="480" height="190">
+  <title>MusikKu · Aplikasi musik</title>
+  <style>
+    @keyframes pulse { 50% { transform:scaleY(.45) } }
+    @media (prefers-reduced-motion:no-preference) {
+      .beat { animation:pulse 1.6s ease-in-out infinite }
+      .echo { animation-delay:-.8s }
+    }
+  </style>
+  <defs>
+    <radialGradient id="light" cx=".83" cy=".05" r="1">
+      <stop stop-color="#a5dbff"/><stop offset=".29" stop-color="#527af8"/><stop offset=".72" stop-color="#2c3172"/><stop offset="1" stop-color="#141939"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".25" y2="1">
+      <stop stop-color="white" stop-opacity=".43"/><stop offset=".42" stop-color="#d0dfff" stop-opacity=".04"/><stop offset="1" stop-color="#85a5ff" stop-opacity=".17"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".85" y2="1">
+      <stop stop-color="white"/><stop offset=".45" stop-color="#bad7ff" stop-opacity=".15"/><stop offset="1" stop-color="#d7cdff"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="190" rx="28" fill="url(#light)"/>
+  <g transform="translate(222 54)" stroke="#cceaff" stroke-linecap="round" stroke-width="11" opacity=".53">
+    <path class="beat" d="M0-5V5M36-22V22M72-35V35M108-26V26M144-42V42M180-11V11"/>
+    <path class="beat echo" d="M18-15V15M54-38V38M90-16V16M126-34V34M162-26V26"/>
+  </g>
+  <rect x="10" y="10" width="460" height="170" rx="21" fill="#11143b" fill-opacity=".46" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="32" y="28" width="64" height="64" rx="20" fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/>
+  <g fill="#ceeeff" stroke="#ceeeff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="52" cy="74" rx="6" ry="5"/><ellipse cx="73" cy="69" rx="6" ry="5"/>
+    <path fill="none" d="M58 74V47l21-5v27M58 55l21-5"/>
+    <path fill="none" stroke="white" d="M417 63l21-21m-20 0h20v20"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="32" y="132" fill="white" font-size="34" font-weight="650">MusikKu</text>
+    <text x="33" y="162" fill="#d3e5ff" font-size="22">Aplikasi pemutar musik</text>
+  </g>
+</svg>
