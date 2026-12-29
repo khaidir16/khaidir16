@@ -3,27 +3,27 @@
   <desc id="desc">136 kontribusi dalam 27 hari aktif. Januari 4, Mei 3, Juni 3, Juli 14, Agustus 19, Desember 93. Bulan lainnya nol.</desc>
   <defs>
     <radialGradient id="glow" cx=".98" cy=".92" r="1">
-      <stop stop-color="#83ffed"/><stop offset=".25" stop-color="#227fbc"/><stop offset=".61" stop-color="#243978"/><stop offset="1" stop-color="#101934"/>
+      <stop stop-color="#c7cfd7"/><stop offset=".25" stop-color="#687684"/><stop offset=".61" stop-color="#333941"/><stop offset="1" stop-color="#171a1e"/>
     </radialGradient>
     <linearGradient id="edge" x2=".88" y2=".85">
-      <stop stop-color="white"/><stop offset=".3" stop-color="#a4ebff" stop-opacity=".16"/><stop offset=".66" stop-color="#d6eaff"/><stop offset=".85" stop-color="#a3feff" stop-opacity=".24"/><stop offset="1" stop-color="white"/>
+      <stop stop-color="white"/><stop offset=".3" stop-color="#dfe5eb" stop-opacity=".16"/><stop offset=".66" stop-color="#eaf0f5"/><stop offset=".85" stop-color="#dfe5eb" stop-opacity=".24"/><stop offset="1" stop-color="white"/>
     </linearGradient>
     <linearGradient id="bar" x2="0" y2="1">
-      <stop stop-color="#d0ffff"/><stop offset=".22" stop-color="#68faff"/><stop offset="1" stop-color="#6ca7ff"/>
+      <stop stop-color="#f6f8fa"/><stop offset=".22" stop-color="#b8c9d7"/><stop offset="1" stop-color="#a9b6c2"/>
     </linearGradient>
   </defs>
   <rect width="1000" height="236" fill="url(#glow)" rx="32"/>
-  <rect x="15" y="15" width="970" height="206" rx="23" fill="#0b1432" fill-opacity=".56" stroke="url(#edge)" stroke-width="2"/>
+  <rect x="15" y="15" width="970" height="206" rx="23" fill="#101215" fill-opacity=".56" stroke="url(#edge)" stroke-width="2"/>
   <g font-family="Segoe UI,Arial,sans-serif" fill="white">
     <text x="52" y="68" font-size="35" font-weight="600">Ritme kontribusi</text>
-    <text x="54" y="103" font-size="23" fill="#c7deff">21 Des 2025 — 24 Des 2026</text>
-    <text x="52" y="177" font-size="54" font-weight="700">136<tspan font-size="23" font-weight="400" fill="#d1eeff"> kontribusi</tspan></text>
-    <text x="294" y="177" font-size="54" font-weight="700">27<tspan font-size="23" font-weight="400" fill="#d1eeff"> hari aktif</tspan></text>
-    <path stroke="#e4faff" stroke-opacity=".28" stroke-width="2" d="M523 67H941M523 117H941M523 167H941"/>
+    <text x="54" y="103" font-size="23" fill="#c7cfd7">21 Des 2025 — 24 Des 2026</text>
+    <text x="52" y="177" font-size="54" font-weight="700">136<tspan font-size="23" font-weight="400" fill="#d3d9df"> kontribusi</tspan></text>
+    <text x="294" y="177" font-size="54" font-weight="700">27<tspan font-size="23" font-weight="400" fill="#d3d9df"> hari aktif</tspan></text>
+    <path stroke="#f6f8fa" stroke-opacity=".28" stroke-width="2" d="M523 67H941M523 117H941M523 167H941"/>
     <path stroke="url(#bar)" stroke-width="22" d="M540 167v-4M680 167v-3M715 167v-3M750 167v-14M785 167v-19M925 167V74"/>
-    <g font-size="20" fill="#d6edff" text-anchor="middle">
+    <g font-size="20" fill="#d3d9df" text-anchor="middle">
       <text x="540" y="197">Jan</text><text x="645" y="197">Apr</text><text x="750" y="197">Jul</text><text x="855" y="197">Okt</text><text x="925" y="197">Des</text>
-      <text x="925" y="60" fill="#b9ffff" font-weight="700">93</text>
+      <text x="925" y="60" fill="#eaf0f5" font-weight="700">93</text>
     </g>
   </g>
 </svg>

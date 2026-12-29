@@ -2,28 +2,28 @@
   <title>Simulasi CAP Theorem</title>
   <defs>
     <radialGradient id="light" cx=".9" cy=".1" r="1">
-      <stop stop-color="#ffcced"/><stop offset=".26" stop-color="#d555a6"/><stop offset=".64" stop-color="#502658"/><stop offset="1" stop-color="#201534"/>
+      <stop stop-color="#c7cfd7"/><stop offset=".26" stop-color="#687684"/><stop offset=".64" stop-color="#333941"/><stop offset="1" stop-color="#171a1e"/>
     </radialGradient>
     <linearGradient id="glass" x2=".25" y2="1">
-      <stop stop-color="white" stop-opacity=".43"/><stop offset=".42" stop-color="#ffcefd" stop-opacity=".04"/><stop offset="1" stop-color="#ff85cb" stop-opacity=".17"/>
+      <stop stop-color="white" stop-opacity=".43"/><stop offset=".42" stop-color="#eaf0f5" stop-opacity=".04"/><stop offset="1" stop-color="#a9b6c2" stop-opacity=".17"/>
     </linearGradient>
     <linearGradient id="edge" x2=".85" y2="1">
-      <stop stop-color="white"/><stop offset=".45" stop-color="#ffb9ed" stop-opacity=".15"/><stop offset="1" stop-color="#ffcdf5"/>
+      <stop stop-color="white"/><stop offset=".45" stop-color="#dfe5eb" stop-opacity=".15"/><stop offset="1" stop-color="#eaf0f5"/>
     </linearGradient>
   </defs>
   <rect width="480" height="190" rx="28" fill="url(#light)"/>
   <g fill="url(#glass)" stroke="url(#edge)" stroke-width="2" stroke-linejoin="round">
     <path d="M210 0L363 99Q385 114 403 93L463 4Z"/><path d="M275 0L374 80Q389 92 399 77L444 0Z"/>
   </g>
-  <rect x="10" y="10" width="460" height="170" rx="21" fill="#20102e" fill-opacity=".46" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="10" y="10" width="460" height="170" rx="21" fill="#101215" fill-opacity=".46" stroke="url(#edge)" stroke-width="1.5"/>
   <rect x="32" y="28" width="64" height="64" rx="20" fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/>
-  <g fill="none" stroke="#ffd3ee" stroke-width="3.5" stroke-linecap="round">
+  <g fill="none" stroke="#f6f8fa" stroke-width="3.5" stroke-linecap="round">
     <circle cx="64" cy="45" r="6"/><circle cx="48" cy="73" r="6"/><circle cx="80" cy="73" r="6"/>
     <path d="M61 51L51 67M67 51L77 67M55 73H73"/>
     <path stroke="white" d="M417 63l21-21m-20 0h20v20"/>
   </g>
   <g font-family="Segoe UI,Arial,sans-serif">
     <text x="32" y="132" fill="white" font-size="34" font-weight="650">CAP Theorem</text>
-    <text x="33" y="162" fill="#ffd6ee" font-size="22">Simulasi sistem terdistribusi</text>
+    <text x="33" y="162" fill="#d3d9df" font-size="22">Simulasi sistem terdistribusi</text>
   </g>
 </svg>

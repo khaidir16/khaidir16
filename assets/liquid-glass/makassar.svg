@@ -2,26 +2,26 @@
   <title>Dasbor risiko banjir Makassar</title>
   <defs>
     <radialGradient id="light" cx=".9" cy=".06" r="1">
-      <stop stop-color="#70faff"/><stop offset=".28" stop-color="#008bcd"/><stop offset=".65" stop-color="#153161"/><stop offset="1" stop-color="#0d1837"/>
+      <stop stop-color="#c7cfd7"/><stop offset=".28" stop-color="#687684"/><stop offset=".65" stop-color="#333941"/><stop offset="1" stop-color="#171a1e"/>
     </radialGradient>
     <linearGradient id="glass" x2=".25" y2="1">
-      <stop stop-color="white" stop-opacity=".43"/><stop offset=".42" stop-color="#baf7ff" stop-opacity=".04"/><stop offset="1" stop-color="#59caff" stop-opacity=".17"/>
+      <stop stop-color="white" stop-opacity=".43"/><stop offset=".42" stop-color="#eaf0f5" stop-opacity=".04"/><stop offset="1" stop-color="#a9b6c2" stop-opacity=".17"/>
     </linearGradient>
     <linearGradient id="edge" x2=".85" y2="1">
-      <stop stop-color="white"/><stop offset=".45" stop-color="#adf7ff" stop-opacity=".15"/><stop offset="1" stop-color="#a8fdff"/>
+      <stop stop-color="white"/><stop offset=".45" stop-color="#dfe5eb" stop-opacity=".15"/><stop offset="1" stop-color="#eaf0f5"/>
     </linearGradient>
   </defs>
   <rect width="480" height="190" rx="28" fill="url(#light)"/>
   <path d="M136 88Q230-21 313 55T480 35V81Q403 152 302 74T136 88" fill="url(#glass)"/>
   <path d="M163 64Q228-15 320 66T480 54M232 17C330 14 336 181 480 83" fill="none" stroke="url(#edge)" stroke-width="2"/>
-  <rect x="10" y="10" width="460" height="170" rx="21" fill="#101833" fill-opacity=".46" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="10" y="10" width="460" height="170" rx="21" fill="#101215" fill-opacity=".46" stroke="url(#edge)" stroke-width="1.5"/>
   <rect x="32" y="28" width="64" height="64" rx="20" fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/>
-  <g fill="none" stroke="#b8fbff" stroke-width="3.5" stroke-linecap="round">
+  <g fill="none" stroke="#f6f8fa" stroke-width="3.5" stroke-linecap="round">
     <path d="M55 55Q55 51 64 40Q73 51 73 55A9 9 0 0 1 55 55ZM45 73q5-5 10 0t10 0t10 0t9 0"/>
     <path stroke="white" d="M417 63l21-21m-20 0h20v20"/>
   </g>
   <g font-family="Segoe UI,Arial,sans-serif">
     <text x="32" y="132" fill="white" font-size="34" font-weight="650">Banjir Makassar</text>
-    <text x="33" y="162" fill="#b8e9ff" font-size="22">Dasbor risiko banjir</text>
+    <text x="33" y="162" fill="#d3d9df" font-size="22">Dasbor risiko banjir</text>
   </g>
 </svg>

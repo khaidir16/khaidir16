@@ -8,7 +8,8 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,php,python,dart,flutter,html,redis,docker" width="560" alt="Teknologi: TypeScript, JavaScript, React, Node.js, PHP, Python, Dart, Flutter, HTML, Redis, Docker" />
+  <code>TypeScript</code> <code>JavaScript</code> <code>React</code> <code>Node.js</code> <code>PHP</code> <code>Python</code>
+  <code>Dart</code> <code>Flutter</code> <code>HTML</code> <code>Redis</code> <code>Docker</code>
 </p>
 
 <a name="rixx-projects"></a>
